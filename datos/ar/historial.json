@@ -1883,5 +1883,82 @@
       "Bregman": true,
       "Larreta": true
     }
+  },
+  {
+    "fecha": "01/12 08:57",
+    "fecha_completa": "01/12/2026 08:57",
+    "fecha_iso": "2026-12-01",
+    "metodo": 3,
+    "solo_nuevos": true,
+    "datos": {
+      "Milei": {
+        "POS": 49,
+        "NEG": 71,
+        "NEU": 23
+      },
+      "Massa": {
+        "POS": 4,
+        "NEG": 13,
+        "NEU": 5
+      },
+      "Kicillof": {
+        "POS": 4,
+        "NEG": 24,
+        "NEU": 6
+      },
+      "Macri": {
+        "POS": 1,
+        "NEG": 28,
+        "NEU": 4
+      },
+      "Bullrich": {
+        "POS": 1,
+        "NEG": 12,
+        "NEU": 3
+      },
+      "Cristina": {
+        "POS": 9,
+        "NEG": 25,
+        "NEU": 8
+      },
+      "Máximo Kirchner": {
+        "POS": 1,
+        "NEG": 4,
+        "NEU": 2
+      },
+      "Villarruel": {
+        "POS": 2,
+        "NEG": 7,
+        "NEU": 1
+      },
+      "Grabois": {
+        "POS": 8,
+        "NEG": 24,
+        "NEU": 5
+      },
+      "Bregman": {
+        "POS": 20,
+        "NEG": 15,
+        "NEU": 10
+      },
+      "Larreta": {
+        "POS": 5,
+        "NEG": 13,
+        "NEU": 3
+      }
+    },
+    "pocos_datos": {
+      "Milei": false,
+      "Massa": true,
+      "Kicillof": true,
+      "Macri": true,
+      "Bullrich": true,
+      "Cristina": true,
+      "Máximo Kirchner": true,
+      "Villarruel": true,
+      "Grabois": true,
+      "Bregman": true,
+      "Larreta": true
+    }
   }
 ]

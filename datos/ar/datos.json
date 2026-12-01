@@ -1,57 +1,57 @@
 {
   "Milei": {
-    "POS": 18,
-    "NEG": 50,
-    "NEU": 26
+    "POS": 49,
+    "NEG": 71,
+    "NEU": 23
   },
   "Massa": {
-    "POS": 2,
-    "NEG": 7,
-    "NEU": 4
+    "POS": 4,
+    "NEG": 13,
+    "NEU": 5
   },
   "Kicillof": {
-    "POS": 2,
-    "NEG": 21,
-    "NEU": 4
+    "POS": 4,
+    "NEG": 24,
+    "NEU": 6
   },
   "Macri": {
-    "POS": 2,
-    "NEG": 9,
-    "NEU": 0
-  },
-  "Bullrich": {
-    "POS": 0,
-    "NEG": 11,
-    "NEU": 1
-  },
-  "Cristina": {
-    "POS": 7,
+    "POS": 1,
     "NEG": 28,
-    "NEU": 11
-  },
-  "Máximo Kirchner": {
-    "POS": 0,
-    "NEG": 3,
-    "NEU": 0
-  },
-  "Villarruel": {
-    "POS": 1,
-    "NEG": 3,
-    "NEU": 3
-  },
-  "Grabois": {
-    "POS": 1,
-    "NEG": 9,
     "NEU": 4
   },
-  "Bregman": {
-    "POS": 3,
-    "NEG": 3,
+  "Bullrich": {
+    "POS": 1,
+    "NEG": 12,
+    "NEU": 3
+  },
+  "Cristina": {
+    "POS": 9,
+    "NEG": 25,
+    "NEU": 8
+  },
+  "Máximo Kirchner": {
+    "POS": 1,
+    "NEG": 4,
     "NEU": 2
   },
+  "Villarruel": {
+    "POS": 2,
+    "NEG": 7,
+    "NEU": 1
+  },
+  "Grabois": {
+    "POS": 8,
+    "NEG": 24,
+    "NEU": 5
+  },
+  "Bregman": {
+    "POS": 20,
+    "NEG": 15,
+    "NEU": 10
+  },
   "Larreta": {
-    "POS": 3,
-    "NEG": 28,
-    "NEU": 2
+    "POS": 5,
+    "NEG": 13,
+    "NEU": 3
   }
 }

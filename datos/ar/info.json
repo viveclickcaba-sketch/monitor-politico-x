@@ -2,7 +2,7 @@
   "pais": "Argentina",
   "codigo": "ar",
   "idioma": "es",
-  "actualizado": "27/11/2026 08:51",
+  "actualizado": "01/12/2026 08:57",
   "metodo": 3,
   "solo_nuevos": true,
   "fuente": "Comentarios de YouTube",
@@ -46,65 +46,65 @@
     "comentarios": 50,
     "canales": 5
   },
-  "total_comentarios": 268,
+  "total_comentarios": 410,
   "acumulado": {
     "dias": 30,
-    "corridas": 19,
+    "corridas": 20,
     "datos": {
       "Milei": {
-        "POS": 135,
-        "NEG": 453,
-        "NEU": 131
+        "POS": 184,
+        "NEG": 524,
+        "NEU": 154
       },
       "Massa": {
-        "POS": 11,
-        "NEG": 73,
-        "NEU": 27
+        "POS": 15,
+        "NEG": 86,
+        "NEU": 32
       },
       "Kicillof": {
-        "POS": 20,
-        "NEG": 134,
-        "NEU": 30
+        "POS": 24,
+        "NEG": 158,
+        "NEU": 36
       },
       "Macri": {
-        "POS": 14,
-        "NEG": 119,
-        "NEU": 10
+        "POS": 15,
+        "NEG": 147,
+        "NEU": 14
       },
       "Bullrich": {
-        "POS": 19,
-        "NEG": 85,
-        "NEU": 10
+        "POS": 20,
+        "NEG": 97,
+        "NEU": 13
       },
       "Cristina": {
-        "POS": 64,
-        "NEG": 198,
-        "NEU": 77
+        "POS": 73,
+        "NEG": 223,
+        "NEU": 85
       },
       "Máximo Kirchner": {
-        "POS": 0,
-        "NEG": 28,
-        "NEU": 7
+        "POS": 1,
+        "NEG": 32,
+        "NEU": 9
       },
       "Villarruel": {
-        "POS": 17,
-        "NEG": 73,
-        "NEU": 35
+        "POS": 19,
+        "NEG": 80,
+        "NEU": 36
       },
       "Grabois": {
-        "POS": 15,
-        "NEG": 70,
-        "NEU": 18
+        "POS": 23,
+        "NEG": 94,
+        "NEU": 23
       },
       "Bregman": {
-        "POS": 11,
-        "NEG": 23,
-        "NEU": 16
+        "POS": 31,
+        "NEG": 38,
+        "NEU": 26
       },
       "Larreta": {
-        "POS": 12,
-        "NEG": 106,
-        "NEU": 11
+        "POS": 17,
+        "NEG": 119,
+        "NEU": 14
       }
     },
     "pocos_datos": {
@@ -123,967 +123,1025 @@
   },
   "detalle": {
     "Milei": {
-      "videos": 38,
-      "comentarios": 94,
+      "videos": 39,
+      "comentarios": 143,
       "pocos_datos": false,
       "canales": {
-        "Los Herederos de Alberdi": 18,
-        "Axel Nesi": 13,
-        "Adrián Ackerman": 11,
-        "Revolución Popular Noticias": 8,
-        "Politica Argentina": 7,
-        "Crónica TV": 6,
-        "CLARÍN": 6,
-        "C5N": 5,
-        "José Viñuela #CiberPeriodismo": 5,
-        "AHORA PLAY": 3,
-        "El Peluca Milei Cortos": 3,
-        "LA NACION": 2,
-        "El Destape": 2,
-        "Mati Aromi": 1,
-        "Break Point Noticias": 1,
-        "LA ROSCA Y LA PELOTA": 1,
-        "Ciudadano news": 1,
-        "NICO ZAPATA": 1
+        "Revolución Popular Noticias": 19,
+        "CLARÍN": 16,
+        "Oficina del Presidente": 16,
+        "Politica Argentina": 13,
+        "El Peluca Milei": 12,
+        "Adrián Ackerman": 12,
+        "AHORA PLAY": 12,
+        "Mate con Mote": 11,
+        "El Destape": 8,
+        "Oficina Anti Milei": 8,
+        "El Cronista": 4,
+        "C5N": 4,
+        "Axel Nesi": 2,
+        "Break Point Noticias": 2,
+        "NICO ZAPATA": 2,
+        "Derecha Diario TV": 1,
+        "Las Fuerzas de La Pala": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
-        "canal_extranjero": 12,
+        "canal_extranjero": 11,
         "canal_oficial": 0
       },
       "comentarios_descartados": {
-        "ya_contado": 51,
-        "menciona_otros": 30,
-        "mismo_autor": 15,
-        "texto_repetido": 13,
-        "cuenta_nueva": 2,
-        "tope_canal": 72,
-        "ironia": 47
+        "ya_contado": 24,
+        "menciona_otros": 36,
+        "mismo_autor": 20,
+        "texto_repetido": 12,
+        "cuenta_nueva": 0,
+        "tope_canal": 31,
+        "ironia": 50
       },
       "videos_destacados": [
         {
-          "titulo": "¿Por qué las Mujeres ODIAN a Milei?",
-          "canal": "Los Herederos de Alberdi",
-          "url": "https://www.youtube.com/watch?v=87WZqXo7fzs",
-          "comentarios": 571,
-          "vistas": 111529
+          "titulo": "Españoles después de sacar a Pedro Sánchez apoyan a Argentina y a Milei",
+          "canal": "Mate con Mote",
+          "url": "https://www.youtube.com/watch?v=6_Hn5GA5VUk",
+          "comentarios": 488,
+          "vistas": 155290
         },
         {
-          "titulo": "JAVIER MILEI TOTALMENTE SACADO ANUNCIO QUE VA A CAMBIAR TODO",
-          "canal": "Axel Nesi",
-          "url": "https://www.youtube.com/watch?v=-HiIGfKLSSc",
-          "comentarios": 547,
-          "vistas": 81832
+          "titulo": "Libertarios agreden a Cuneo tras la baja del dolar - #cuneo santiago cuneo javier milei",
+          "canal": "Politica Argentina",
+          "url": "https://www.youtube.com/watch?v=18BIG3Z2wvs",
+          "comentarios": 351,
+          "vistas": 86141
         },
         {
-          "titulo": "Así es el increíble CYBERTRUCK de TESLA que ELON MUSK le regaló a MILEI",
-          "canal": "Ciudadano news",
-          "url": "https://www.youtube.com/watch?v=xCOHBLx2rW8",
-          "comentarios": 303,
-          "vistas": 71988
+          "titulo": "Dolar a $2500 - ( Santiago Cuneo vs Javier Milei )",
+          "canal": "Politica Argentina",
+          "url": "https://www.youtube.com/watch?v=h4yppCJ0kac",
+          "comentarios": 283,
+          "vistas": 116718
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "UgxKy7pDm0Ow2sWf8zd4AaABAg",
-            "texto": "Vamos todavia grande MILEI VLLC.",
-            "likes": 161
+            "id": "Ugxo75QJDsHJRZHHQph4AaABAg",
+            "texto": "Es Impresionante lo Que esta ocurriendo en la Argentina! 🇦🇷 gracias Presidente MILEI, gracias a Marin a ENI y XRG!",
+            "likes": 76
           },
           {
-            "id": "UgwfiP7lz3JAqJJN4Ol4AaABAg",
-            "texto": "El único que dice la verdad de milei",
-            "likes": 10
+            "id": "UgxJoNHTfg1ZV4xbyyR4AaABAg",
+            "texto": "Que orgullosa de mi país me siento!! Veo estos informes y pareciera que se trata de otro país. Es que Hoy Es Otro País, lejos de las gestiones Berretas, Korruptas, llenas de argumentos vacíos, críticas y chismes de peluquería. Gracias Milei por tanto!!! A seguir, que faltan 5 añi",
+            "likes": 47
           },
           {
-            "id": "Ugx9ZEVC_z4BQX1-1Id4AaABAg",
-            "texto": "yo le creo a milei, es inteligente muy acertado  y  hombre sincero, tiene muchos enemigos  poque le lo envidia  su talenton y son rncorosos",
-            "likes": 8
+            "id": "Ugw2wt-8D76CWvXMAHl4AaABAg",
+            "texto": "NO VEO LA HORA DE VOTAR DE NUEVO A MILEI VIVA LA LIBERTAD CARAJOOOOOO",
+            "likes": 36
           }
         ],
         "negativos": [
           {
-            "id": "UgzCExLPHkUMCcOvoep4AaABAg",
-            "texto": "Mis hermanas, madre y amigas no les agrada Milei. Yo supongo que es porque la mayoría de las mujeres ven la vida por un lado más  sentimental, quisieran que el mundo funcione de buenas intenciones, pero esa no es la realidad. Yo vote a Miley y lo banco, no me importa que grite o ",
-            "likes": 103
+            "id": "Ugzx4hwe6xNU297IyJt4AaABAg",
+            "texto": "Es un pe lo tu do. Patricia es Milei. Como no se da cuenta ?",
+            "likes": 93
           },
           {
-            "id": "Ugx7vo-5mVS20suHDq94AaABAg",
-            "texto": "Fiscalice elecciones y vi cantidades de mujeres votando a Milei",
-            "likes": 85
-          },
-          {
-            "id": "UgzETrvzXXhpLoPtE9t4AaABAg",
-            "texto": "¿Me pueden entrevistar a mí?  Porque al final sólo le dan difusión a estas feministas resentidas, pero a las mujeres (MUJERES) que no odiamos ni a los hombres ni a Milei, no nos dan ni 3 segundos de expresión. Pónganse las pilas con eso.",
+            "id": "Ugxtnwks3_iFddu9VQV4AaABAg",
+            "texto": "Saquen a los inútiles del gobierno, somos el hazme llorar de todo el mundo.  Renuncia Milei.  Tené un poco de honor!",
             "likes": 52
+          },
+          {
+            "id": "UgxfK0hZon96VDpgf2R4AaABAg",
+            "texto": "Grande Dr MILEI, es un  ciudadano de valores morales que con capacidad y honradez está conduciendo al país hacia un futuro  promisorio. \nGracias Presidente, sin duda el mejor!!!\nAdelante, y los políticos de gobiernos anteriores, que tuvieron la oportunidad política de engrandecer",
+            "likes": 35
           }
         ]
       },
       "revisables": [
         {
-          "id": "UgxKy7pDm0Ow2sWf8zd4AaABAg",
-          "texto": "Vamos todavia grande MILEI VLLC.",
-          "likes": 161,
+          "id": "Ugzx4hwe6xNU297IyJt4AaABAg",
+          "texto": "Es un pe lo tu do. Patricia es Milei. Como no se da cuenta ?",
+          "likes": 93,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugxo75QJDsHJRZHHQph4AaABAg",
+          "texto": "Es Impresionante lo Que esta ocurriendo en la Argentina! 🇦🇷 gracias Presidente MILEI, gracias a Marin a ENI y XRG!",
+          "likes": 76,
           "s": "POS"
         },
         {
-          "id": "UgxAESg6gZGiujqTleV4AaABAg",
-          "texto": "Soy mina y banco a Milei desde que lo conocí en Intratables allá en el 2015 cuando tenía 23 años. \nIncluso se lo “vendí” a mi pareja de ese momento hasta q también se dió cuenta de q era sincero y honesto a la hora de hablar. \nSiempre me cagu* en las formas, yo me quedo con el contenido y desp evalúo si lo q haces se condice con lo q dijiste.\nMilei es la primer persona q llega a la política siendo",
-          "likes": 145,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzCExLPHkUMCcOvoep4AaABAg",
-          "texto": "Mis hermanas, madre y amigas no les agrada Milei. Yo supongo que es porque la mayoría de las mujeres ven la vida por un lado más  sentimental, quisieran que el mundo funcione de buenas intenciones, pero esa no es la realidad. Yo vote a Miley y lo banco, no me importa que grite o putee, mientras arregle la economía.",
-          "likes": 103,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugzp2UhRa6K4S80B_Up4AaABAg",
-          "texto": "Hay mujeres y mujeres, no no , aguante Milei",
-          "likes": 92,
-          "s": "NEU"
-        },
-        {
-          "id": "UgwXRy2JqrS4nZ82Kkl4AaABAg",
-          "texto": "Soy mujer con 66 años, voté y seguiré votando a Milei, que me importa si grita o está despeinado si hace bien las cosas!!! Miran hasta la punta de sus narices, no ven el bien que le está haciendo al país!!! VLLC MILEI 2027",
-          "likes": 86,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugx7vo-5mVS20suHDq94AaABAg",
-          "texto": "Fiscalice elecciones y vi cantidades de mujeres votando a Milei",
-          "likes": 85,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugx-pFOAMVRDubu2RIl4AaABAg",
-          "texto": "Soy mujer  jubilada Emfermera Universitaria AMO  a. MILEI ❤❤❤❤❤❤VLLC VAMOS PRESIDENTE VAMOS ARGENTINA 💪 FUERZA",
-          "likes": 81,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzETrvzXXhpLoPtE9t4AaABAg",
-          "texto": "¿Me pueden entrevistar a mí?  Porque al final sólo le dan difusión a estas feministas resentidas, pero a las mujeres (MUJERES) que no odiamos ni a los hombres ni a Milei, no nos dan ni 3 segundos de expresión. Pónganse las pilas con eso.",
+          "id": "Ugxtnwks3_iFddu9VQV4AaABAg",
+          "texto": "Saquen a los inútiles del gobierno, somos el hazme llorar de todo el mundo.  Renuncia Milei.  Tené un poco de honor!",
           "likes": 52,
           "s": "NEG"
         },
         {
-          "id": "Ugx9qRig_CqGGO1U29V4AaABAg",
-          "texto": "Hay una explicación mucho más simple. Las encuestas y entrevistas se hacen en capitak donde el feminismo atraviesa mucho mas. Las verdaderas mujeres saben que un hombre que piensa y vota a Milei es un hombre orgullosamente proveedor y padre de familia responsable, que se preocupa por las decisiones que beneficie a su familia sin importar que el salga perdiendo en ciertas situaciones.",
-          "likes": 30,
+          "id": "UgxJoNHTfg1ZV4xbyyR4AaABAg",
+          "texto": "Que orgullosa de mi país me siento!! Veo estos informes y pareciera que se trata de otro país. Es que Hoy Es Otro País, lejos de las gestiones Berretas, Korruptas, llenas de argumentos vacíos, críticas y chismes de peluquería. Gracias Milei por tanto!!! A seguir, que faltan 5 añitos más!! 💜🇦🇷💪🏻🦁",
+          "likes": 47,
+          "s": "POS"
+        },
+        {
+          "id": "UgznxGqd0bZsCIHF2uZ4AaABAg",
+          "texto": "Ecxelente! Discurso !\nSeñor Presidente  JAVIER MILEI 🇦🇷💜🦁💜🇦🇷",
+          "likes": 37,
           "s": "NEU"
         },
         {
-          "id": "UgwJin9IhxwwzJKYqeF4AaABAg",
-          "texto": "Viven en otro planeta estas mujeres Dios quien les lavo la cabeza . Gracias a Dios en mi ambiente apoyan a milei",
-          "likes": 20,
+          "id": "Ugw2wt-8D76CWvXMAHl4AaABAg",
+          "texto": "NO VEO LA HORA DE VOTAR DE NUEVO A MILEI VIVA LA LIBERTAD CARAJOOOOOO",
+          "likes": 36,
+          "s": "POS"
+        },
+        {
+          "id": "UgxfK0hZon96VDpgf2R4AaABAg",
+          "texto": "Grande Dr MILEI, es un  ciudadano de valores morales que con capacidad y honradez está conduciendo al país hacia un futuro  promisorio. \nGracias Presidente, sin duda el mejor!!!\nAdelante, y los políticos de gobiernos anteriores, que tuvieron la oportunidad política de engrandecer a la Argentina, tengan a bien pasar al olvido, al silencio,  porque sus gestiones fueron un desolador  fracaso en todas",
+          "likes": 35,
           "s": "NEG"
         },
         {
-          "id": "UgxVjzaLrWDneDtRt6t4AaABAg",
-          "texto": "Si está Milei. Q hablas al pedo. Debería estar preso este tipo.",
-          "likes": 15,
+          "id": "UgzYo18kn3jriBL1BIF4AaABAg",
+          "texto": "❤QUE ORGULLO TENGO DE SER ARGENTINA 💙 VIVA LA LIBERTAD CARAJO BENDICIONES EXCELENTÍSIMO SEÑOR PRESIDENTE MILEI GRACIAS SIGA ADELANTE GRACIAS ❤SEÑOR  HORACIO MARIN POR TODO Y TRANFORMAR ARGENTINA  GRACIAS 🎉🎉🎉🎉🎉ARRIBA ARGENTINA ❤❤❤❤",
+          "likes": 33,
+          "s": "POS"
+        },
+        {
+          "id": "Ugwea5n8FtFBMfo-HtR4AaABAg",
+          "texto": "Impresionanteeee!!! Todo un lujo: el Presidente Milei, el Presidente de YPF Marín, el Ministro de Economía y todos sus equipos. Parece soñado. Mil felicitaciones para todos!!\nAdmiración y cariño desde Mendoza!!!🌞🇦🇷",
+          "likes": 31,
+          "s": "POS"
+        },
+        {
+          "id": "UgxVymvVaq2mrnFQinJ4AaABAg",
+          "texto": "Apoyo total e incondicional a Milei.",
+          "likes": 26,
+          "s": "POS"
+        },
+        {
+          "id": "Ugyw24wqwajYAifoH1R4AaABAg",
+          "texto": "EL MEJOR PRESIDENTE DE LA HISTORIA ARGENTINA , GRACIAS PRESIDENTE JAVIER MILEI, DIOS LO BENDIGA",
+          "likes": 23,
+          "s": "POS"
+        },
+        {
+          "id": "UgzYs9rk4AYXXcXuWyB4AaABAg",
+          "texto": "Mi Pte.Milei es un genio felicitaciones❤",
+          "likes": 22,
+          "s": "POS"
+        },
+        {
+          "id": "UgzmQGm1pNl0q8M-dUZ4AaABAg",
+          "texto": "Milei hablando de moral ??",
+          "likes": 21,
           "s": "NEG"
         },
         {
-          "id": "Ugy9bjX_TueyQMEKC554AaABAg",
-          "texto": "🤡milei es un payaso,no sabe nada de economia ,yo soy estudiante de economia milei es mucho ruido y pocas nueces mucho circo mucho show🤡🤡🤡",
-          "likes": 15,
-          "s": "NEG"
+          "id": "UgzARkerm45dHxHE-fx4AaABAg",
+          "texto": "Presidente Milei 2027  Gracias.  Horacio. Marin su PASION por YPF la. HIZO BRILLAR y trajo.  Trabajo para Muchos. Gracias  Marin  YPF ORGULLO ARGENTINO",
+          "likes": 19,
+          "s": "POS"
         },
         {
-          "id": "UgwVWqi__0ijeUU-aYN4AaABAg",
-          "texto": "JAVIER MILEI PRESIDENTE.. ARGENTINA 2027",
-          "likes": 10,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugxc3DywTDfEYojY0o14AaABAg",
-          "texto": "LOS VOTANTES DE MILEI... LO.VOTAN POR ENTENDIMIENTO... Y NO POR GUSTO, POR LA CARITA, O POR EL PARTIDO! \nLOS QUE VOTAN A MILEI, SON CONCIENTES DE LO QUE SE ESTÁ HACIENDO!",
-          "likes": 10,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugyby9Y4x8j1BLS5a-54AaABAg",
-          "texto": "Yo vote a milei  y no entiendo cómo mierda me vine a olvidar de lo catastrófico que es votar a cualquier partido que esté de rodillas a EEUU  NOS QUEDAMOS SIN FUTURO SIN PATRIA Y TODOS ESCLAVOS DE INGLATERRA TODOS LOS POLITICOS Jueces FISCALES JEFES DE LAS FUERZAS ARMADAS SON TRAIDORES Entregadores DE LA PATRIA",
-          "likes": 10,
+          "id": "UgzARuO-QgttO7mWbxp4AaABAg",
+          "texto": "BIEN GRAÑA SEGUI HACIENDO PELOTA A ESTOS ESTAFADORES DE MILEI Y COMPAÑIA.",
+          "likes": 19,
           "s": "NEG"
         }
       ],
       "emociones": {
-        "alegria": 18,
-        "tristeza": 1,
-        "enojo": 34,
+        "alegria": 50,
+        "tristeza": 2,
+        "enojo": 43,
         "sorpresa": 0,
         "asco": 0,
-        "miedo": 1,
-        "sin_emocion_clara": 40
+        "miedo": 0,
+        "sin_emocion_clara": 48
       },
-      "agresivos": 4,
+      "agresivos": 5,
       "ponderado_likes": {
-        "POS": 223,
-        "NEG": 451,
-        "NEU": 531
+        "POS": 523,
+        "NEG": 439,
+        "NEU": 105
       },
       "alcance": {
-        "videos": 38,
-        "vistas": 1061363,
-        "likes_videos": 35957
+        "videos": 39,
+        "vistas": 1124654,
+        "likes_videos": 37857
       },
       "polemica": {
-        "respuestas": 100,
-        "promedio": 1.06,
+        "respuestas": 64,
+        "promedio": 0.45,
         "mas_discutido": {
-          "texto": "Soy mina y banco a Milei desde que lo conocí en Intratables allá en el 2015 cuando tenía 23 años. \nIncluso se lo “vendí” a mi pareja de ese momento hasta q también se dió cuenta de q era sincero y honesto a la hora de ha",
-          "respuestas": 17
+          "texto": "Es un pe lo tu do. Patricia es Milei. Como no se da cuenta ?",
+          "respuestas": 7
         }
       },
       "titulos": {
-        "POS": 4,
-        "NEG": 15,
-        "NEU": 13
+        "POS": 7,
+        "NEG": 17,
+        "NEU": 14
       },
       "temas": [
         [
           "presidente",
-          14
-        ],
-        [
-          "mujeres",
-          11
+          27
         ],
         [
           "gracias",
-          6
-        ],
-        [
-          "mundo",
-          5
-        ],
-        [
-          "tipo",
-          5
-        ],
-        [
-          "vote",
-          4
-        ],
-        [
-          "votar",
-          4
-        ],
-        [
-          "veces",
-          4
-        ],
-        [
-          "haciendo",
-          4
-        ],
-        [
-          "mujer",
-          4
+          17
         ],
         [
           "viva",
-          3
+          10
         ],
         [
-          "deuda",
-          3
+          "marin",
+          9
+        ],
+        [
+          "pueblo",
+          8
+        ],
+        [
+          "grande",
+          7
+        ],
+        [
+          "libertad",
+          7
+        ],
+        [
+          "votar",
+          7
+        ],
+        [
+          "mundo",
+          6
+        ],
+        [
+          "senor",
+          6
+        ],
+        [
+          "vllc",
+          6
+        ],
+        [
+          "carajo",
+          5
         ]
       ]
     },
     "Massa": {
       "videos": 40,
-      "comentarios": 13,
+      "comentarios": 22,
       "pocos_datos": true,
       "canales": {
-        "LA ROSCA Y LA PELOTA": 4,
-        "Oficina Anti Milei": 3,
-        "La Política Online": 2,
-        "Canal 8 Stream ": 1,
-        "UN CORRENTINO CANCELADO": 1,
-        "El Archivero Tuyusero.": 1,
-        "De Loredo": 1
+        "La Política Online": 18,
+        "LOVE / ST – El Streaming desde un Shopping": 2,
+        "Leonel Gimenez": 1,
+        "EL ECONOMISTA": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
-        "canal_extranjero": 2,
+        "canal_extranjero": 4,
         "canal_oficial": 0
       },
       "comentarios_descartados": {
-        "ya_contado": 12,
-        "menciona_otros": 17,
-        "mismo_autor": 1,
+        "ya_contado": 13,
+        "menciona_otros": 25,
+        "mismo_autor": 0,
         "texto_repetido": 0,
-        "cuenta_nueva": 0,
-        "tope_canal": 0,
-        "ironia": 9
+        "cuenta_nueva": 1,
+        "tope_canal": 5,
+        "ironia": 7
       },
       "videos_destacados": [
         {
-          "titulo": "TUVIERON QUE MEDIR A SERGIO MASSA Y LOS COMENTARIOS SE SALIERON DE CONTROL",
-          "canal": "UN CORRENTINO CANCELADO",
-          "url": "https://www.youtube.com/watch?v=Xm9B_m-4sFc",
-          "comentarios": 290,
-          "vistas": 28768
+          "titulo": "Massa sobre la eliminación de las PASO: \"El Gobierno se apura en celebrar, falta Diputados\"",
+          "canal": "La Política Online",
+          "url": "https://www.youtube.com/watch?v=q-89M0feejA",
+          "comentarios": 260,
+          "vistas": 46012
         },
         {
-          "titulo": "EXCLUSIVA CON EL RIESGO KUKA | METROGAS Y EL NEGOCIO DE NO CONTROLAR NADA | PAIS DE BOLUDOS | PDB",
-          "canal": "PDB",
-          "url": "https://www.youtube.com/watch?v=tzahPsC40Cs",
-          "comentarios": 204,
-          "vistas": 89923
+          "titulo": "La economía camina... como Milei. Desastre, vergüenza y debacle del gobierno.",
+          "canal": "Emanuel Rodríguez",
+          "url": "https://www.youtube.com/watch?v=vkLvir2UyA8",
+          "comentarios": 203,
+          "vistas": 140193
         },
         {
           "titulo": "¡CAPUTO TRAICIONÓ A MILEI Y SE FUÉ CON SERGIO MASSA!",
           "canal": "Oficina Anti Milei",
           "url": "https://www.youtube.com/watch?v=YKDGggAZDIA",
-          "comentarios": 92,
-          "vistas": 84576
+          "comentarios": 95,
+          "vistas": 87589
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "UgzoWdFp2aTDV2EInlp4AaABAg",
-            "texto": "❤ VAMOSSSS MASSA",
-            "likes": 0
+            "id": "UgwmroB7bErLkfZa6Pp4AaABAg",
+            "texto": "Muy bien Massa les tienen miedo por eso las quieren sacar hay q unirse❤❤❤",
+            "likes": 34
           },
           {
-            "id": "Ugyd42Arp2tk4Ej7dSl4AaABAg",
-            "texto": "Vamos MASSA  Sos mejor y si hay debate este queda bajo la mesa",
+            "id": "UgyZh9MxYZvkMjaxSaR4AaABAg",
+            "texto": "Massa sos grande\n\n.",
+            "likes": 5
+          },
+          {
+            "id": "Ugwh_JkXiDvKWp6bzHF4AaABAg",
+            "texto": "Fuerza Massa.No se olviden de los jubilados.Yo te apoyo y te milito.",
             "likes": 0
           }
         ],
         "negativos": [
           {
-            "id": "UgwhxDXJdttzeNpcBZp4AaABAg",
-            "texto": "Fue totalmente Cierto pero la Cámpora conspiró contra Sergio Massa.",
-            "likes": 2
+            "id": "Ugx9iHrrg-Mv6AMwZO54AaABAg",
+            "texto": "A muco sno le gusta Massa, yo lo vote, en el ultimo debate dijo o que iba a pasar y paso, si bien la economia no era la mejor en su periodo final, las paritarias ogualaban la inflacion, creo que ahora estamos mucho, mucho peor, y como dice Massa el financiamiento, ... aca si es p",
+            "likes": 15
           },
           {
-            "id": "UgwFxAq5_cdTTXqPZup4AaABAg",
-            "texto": "Este tipo tiene  que ir preso, basta ya de pasarse de un Gobierno a otro... Toda esta banda de mafiosos corruptos tienen que ir presos de x vida. Massa si sos inteligente, no agarres la basura de este Gobierno. Sino siempre estamos en la misma.",
-            "likes": 2
+            "id": "Ugz4LmE0riBnOiuSN3t4AaABAg",
+            "texto": "MASSA YIENE QUE IRSE A SU CASA.ESTOS PERSONAJES DENIGRAN LA POLÍTICA.TIENE QUE VENIR GENTE NUEVA LIMPIA.SIN PASADO OSCURO.",
+            "likes": 4
           },
           {
-            "id": "Ugy26s1g6nn-TseDjIR4AaABAg",
-            "texto": "Si Caputto sigue en los próximos gobiernos, gente no lo voten a Massa😮😮😮😮",
-            "likes": 2
+            "id": "UgwHUP3Erpc0f01GaTx4AaABAg",
+            "texto": "Volve Massa.",
+            "likes": 3
           }
         ]
       },
       "revisables": [
         {
-          "id": "UgwHYlvzsA7MVQZlhh94AaABAg",
-          "texto": "Si se postula massa no hay que botarlo, sencillo es la cosa",
+          "id": "UgwmroB7bErLkfZa6Pp4AaABAg",
+          "texto": "Muy bien Massa les tienen miedo por eso las quieren sacar hay q unirse❤❤❤",
+          "likes": 34,
+          "s": "POS"
+        },
+        {
+          "id": "Ugyw1dkL29weLmQ-TJt4AaABAg",
+          "texto": "Fuerza Massa!!!!!! 🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷",
+          "likes": 17,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugx9iHrrg-Mv6AMwZO54AaABAg",
+          "texto": "A muco sno le gusta Massa, yo lo vote, en el ultimo debate dijo o que iba a pasar y paso, si bien la economia no era la mejor en su periodo final, las paritarias ogualaban la inflacion, creo que ahora estamos mucho, mucho peor, y como dice Massa el financiamiento, ... aca si es por este gobierno, aunque no lo dicen habiertamente, seguro privatizarian la UBA",
+          "likes": 15,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyZh9MxYZvkMjaxSaR4AaABAg",
+          "texto": "Massa sos grande\n\n.",
           "likes": 5,
-          "s": "NEU"
-        },
-        {
-          "id": "UgwhxDXJdttzeNpcBZp4AaABAg",
-          "texto": "Fue totalmente Cierto pero la Cámpora conspiró contra Sergio Massa.",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwFxAq5_cdTTXqPZup4AaABAg",
-          "texto": "Este tipo tiene  que ir preso, basta ya de pasarse de un Gobierno a otro... Toda esta banda de mafiosos corruptos tienen que ir presos de x vida. Massa si sos inteligente, no agarres la basura de este Gobierno. Sino siempre estamos en la misma.",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugy26s1g6nn-TseDjIR4AaABAg",
-          "texto": "Si Caputto sigue en los próximos gobiernos, gente no lo voten a Massa😮😮😮😮",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzzU4cyUiwe2Nc33hd4AaABAg",
-          "texto": "Yo voto a Massa",
-          "likes": 0,
-          "s": "NEU"
-        },
-        {
-          "id": "UgwgTzgEEoIF5o2sNoN4AaABAg",
-          "texto": "Massa sos el menos peor",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzoWdFp2aTDV2EInlp4AaABAg",
-          "texto": "❤ VAMOSSSS MASSA",
-          "likes": 0,
           "s": "POS"
         },
         {
-          "id": "Ugyd42Arp2tk4Ej7dSl4AaABAg",
-          "texto": "Vamos MASSA  Sos mejor y si hay debate este queda bajo la mesa",
+          "id": "Ugz4LmE0riBnOiuSN3t4AaABAg",
+          "texto": "MASSA YIENE QUE IRSE A SU CASA.ESTOS PERSONAJES DENIGRAN LA POLÍTICA.TIENE QUE VENIR GENTE NUEVA LIMPIA.SIN PASADO OSCURO.",
+          "likes": 4,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwHUP3Erpc0f01GaTx4AaABAg",
+          "texto": "Volve Massa.",
+          "likes": 3,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugw-0anuvbZ3tDp0pE54AaABAg",
+          "texto": "Se nota mucho Massa  sácate el casette",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugy-5fVTr6vsIFH68_14AaABAg",
+          "texto": "Te voto una y 1000 veces ms Sergio Massa... 🇦🇷✌️",
+          "likes": 1,
+          "s": "NEU"
+        },
+        {
+          "id": "UgzasyUqzR11ECuLF4p4AaABAg",
+          "texto": "Habla, se arrastra es Massa",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgzSaxn_PBsvcgj1lwB4AaABAg",
+          "texto": "Massa tenía razón ✌️🇦🇷🇦🇷🇦🇷",
+          "likes": 1,
+          "s": "NEU"
+        },
+        {
+          "id": "UgyF_boAF-Or_MDJiVt4AaABAg",
+          "texto": "Todos chorros y Massa es uno más, nadie ayuda puro chamullo ya no creo en nadie chorros delincuentes y la gente le creen jajaja",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyXaLzSqAOjV5EPD1l4AaABAg",
+          "texto": "El duro de Massa , tremendo vendido",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwCsnArez7wauZ5qyF4AaABAg",
+          "texto": "Massa sigue vivo? Despues de toda la falopa que se metió",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgzyFtYx_V7YMeDqmv14AaABAg",
+          "texto": "Por favor; peronismo transformador!!  Massa, Randazzo, etc….   Se olvido de De Vido, Lazaro Baez, y toda la caterba que nos trajeron e impusieron.  Este amigo habla sensato? si.  Pero tiene memoria selectiva.  En aras de la discusión intelectual respeto que lo hayan invitado y entender como piensa el otro lado.  De la manera que entregaron el gobierno en 2023 le falta una gran disculpa inicial!!!!",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugwh_JkXiDvKWp6bzHF4AaABAg",
+          "texto": "Fuerza Massa.No se olviden de los jubilados.Yo te apoyo y te milito.",
           "likes": 0,
           "s": "POS"
-        },
-        {
-          "id": "UgzfRJFhDTfZcUtqSud4AaABAg",
-          "texto": "Te propongo otra Julia estrada Natalia de la  Sota vasta de los que apoyamos y fueron perdedores lo mismo Massa  y que le gana le gana.🇦🇷💙🙏",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzTNzpqEAJSHpVv4Zh4AaABAg",
-          "texto": "si si massa 👍👍👍👍",
-          "likes": 0,
-          "s": "NEU"
-        },
-        {
-          "id": "UgyKF0hzKWqHL4VHmI54AaABAg",
-          "texto": "Massa se va a coronar candidato si pero quién lo va a votar? Sus votantes del 2023 seguro que no",
-          "likes": 0,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzbYc28ZeYDuqJdTEN4AaABAg",
-          "texto": "Massa debería estar preso",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugz5HgpTKDuv8uDGEXl4AaABAg",
-          "texto": "MASSA PERPETUA POR COMO NOS DEJARON.",
-          "likes": 0,
-          "s": "NEG"
         }
       ],
       "emociones": {
-        "alegria": 1,
+        "alegria": 3,
         "tristeza": 0,
-        "enojo": 2,
-        "sorpresa": 0,
+        "enojo": 9,
+        "sorpresa": 1,
         "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 10
+        "sin_emocion_clara": 9
       },
       "agresivos": 0,
       "ponderado_likes": {
-        "POS": 2,
-        "NEG": 13,
-        "NEU": 9
+        "POS": 43,
+        "NEG": 41,
+        "NEU": 24
       },
       "alcance": {
         "videos": 40,
-        "vistas": 298744,
-        "likes_videos": 8210
+        "vistas": 355963,
+        "likes_videos": 8591
       },
       "polemica": {
-        "respuestas": 2,
-        "promedio": 0.15,
+        "respuestas": 26,
+        "promedio": 1.18,
         "mas_discutido": {
-          "texto": "Massa sos el menos peor",
-          "respuestas": 1
+          "texto": "Muy bien Massa les tienen miedo por eso las quieren sacar hay q unirse❤❤❤",
+          "respuestas": 14
         }
       },
       "titulos": {
         "POS": 1,
-        "NEG": 12,
-        "NEU": 9
+        "NEG": 11,
+        "NEU": 13
       },
       "temas": [
         [
-          "preso",
+          "inflacion",
           2
         ],
         [
-          "voto",
+          "vote",
+          2
+        ],
+        [
+          "gobierno",
+          2
+        ],
+        [
+          "fuerza",
+          2
+        ],
+        [
+          "habla",
+          2
+        ],
+        [
+          "sacar",
+          2
+        ],
+        [
+          "favor",
+          2
+        ],
+        [
+          "casette",
           1
         ],
         [
-          "vamossss",
+          "sacate",
           1
         ],
         [
-          "debate",
+          "nota",
           1
         ],
         [
-          "bajo",
+          "casa",
           1
         ],
         [
-          "mesa",
-          1
-        ],
-        [
-          "natalia",
-          1
-        ],
-        [
-          "apoyamos",
-          1
-        ],
-        [
-          "sota",
-          1
-        ],
-        [
-          "propongo",
-          1
-        ],
-        [
-          "vasta",
-          1
-        ],
-        [
-          "perdedores",
+          "irse",
           1
         ]
       ]
     },
     "Kicillof": {
       "videos": 40,
-      "comentarios": 27,
+      "comentarios": 34,
       "pocos_datos": true,
       "canales": {
-        "El Destape": 11,
-        "Infobae": 5,
-        "Agarrá La Pala": 4,
-        "Revolución Popular Noticias": 3,
-        "Herrero Liberal  ": 2,
-        "LA NACION": 2
+        "Futurock FM": 13,
+        "Ensalada Rusa": 9,
+        "Politica Argentina": 5,
+        "Break Point Noticias": 4,
+        "LOVE / ST – El Streaming desde un Shopping": 2,
+        "FM Alternativa la radio de TDM ": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
-        "canal_extranjero": 1,
-        "canal_oficial": 1
+        "canal_extranjero": 0,
+        "canal_oficial": 5
       },
       "comentarios_descartados": {
-        "ya_contado": 4,
-        "menciona_otros": 10,
-        "mismo_autor": 0,
+        "ya_contado": 6,
+        "menciona_otros": 23,
+        "mismo_autor": 2,
         "texto_repetido": 0,
-        "cuenta_nueva": 0,
+        "cuenta_nueva": 1,
         "tope_canal": 0,
         "ironia": 9
       },
       "videos_destacados": [
         {
-          "titulo": "SE DISPARÓ EL DÓLAR Y KICILLOF CRECE FUERTE | El editorial de Roberto Navarro",
-          "canal": "El Destape",
-          "url": "https://www.youtube.com/watch?v=HqwMYjj8fIs",
-          "comentarios": 227,
-          "vistas": 114808
+          "titulo": "Fantino alerta un quiebre total entre Cuneo y el peronismo - #cuneo santiago alejandro axel kicillof",
+          "canal": "Politica Argentina",
+          "url": "https://www.youtube.com/watch?v=FVyMP249Bwc",
+          "comentarios": 1321,
+          "vistas": 209172
         },
         {
-          "titulo": "¡¡KICILLOF SE PUSÓ LA 10 Y HACE LO QUE MILEI NO HACE!!",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=Jq8Dzv9An2Y",
-          "comentarios": 115,
-          "vistas": 29338
+          "titulo": "\"KICILLOF TIENE QUE MOSTAR MÁS SANGRE EN LAS VENAS\" | MAYRA ARENA en CÓMO LA VES",
+          "canal": "Futurock FM",
+          "url": "https://www.youtube.com/watch?v=ML7eJPPMwMc",
+          "comentarios": 555,
+          "vistas": 55951
         },
         {
-          "titulo": "LA RECESIÓN DE CAPUTO Y MILEI | El editorial de Ari Lijalad",
-          "canal": "El Destape",
-          "url": "https://www.youtube.com/watch?v=zftj3bmo2qg",
-          "comentarios": 87,
-          "vistas": 47113
+          "titulo": "EL PLAN B DE KICILLOF SI LO DEJAN AFUERA | PÉREZ Y TROIKA CON RIAL Y AYERDI",
+          "canal": "Ensalada Rusa",
+          "url": "https://www.youtube.com/watch?v=-k9HG4Rnonw",
+          "comentarios": 160,
+          "vistas": 31132
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "Ugy0kJwQrb_ItgmDyQ14AaABAg",
-            "texto": "Kicillof para presidente! Junto con Julia  Strada…saludos desde México, los seguimos",
-            "likes": 1
+            "id": "UgyxFOJ9z7iQze6mEEZ4AaABAg",
+            "texto": "Axel Kicillof presidente!!! Sin dedos! El peronismo lo apoya!!!",
+            "likes": 43
           },
           {
-            "id": "Ugx1uQHfFDesVaPItHl4AaABAg",
-            "texto": "AXEL KICILLOF PRESIDENTE",
-            "likes": 1
+            "id": "Ugw3IeYGbkUGMFXRvMB4AaABAg",
+            "texto": "Bien ahí , Rosario y Rial, Kicillof , es el mejor de los nuestros ❤❤❤",
+            "likes": 9
+          },
+          {
+            "id": "Ugx6G8weFz_Hgjvdyvp4AaABAg",
+            "texto": "Aguante Kicillof!!",
+            "likes": 0
           }
         ],
         "negativos": [
           {
-            "id": "Ugya6V1oAYrm1uBShF14AaABAg",
-            "texto": "La verdad no se como Kicillof pudo llegar a Gobernador, la pcia. es un desastre con ese tipo de gente.-",
-            "likes": 30
+            "id": "UgxMu_d14KHu4taLtIN4AaABAg",
+            "texto": "Basta de a dedos! Axel Kicillof mi presidente",
+            "likes": 21
           },
           {
-            "id": "UgwzJwkPa62YlM8NwFl4AaABAg",
-            "texto": "Dios Mio!!!! Este energumeno de Kicillof, que hizo? 7 años..la PESADILLA es este nefasto desgobernadot",
-            "likes": 11
+            "id": "UgwuMx_f70GrxOYvou14AaABAg",
+            "texto": "Desde qué lugar vos podés hablar de Axel kicillof si te ofrecen un cargo estás corriendo",
+            "likes": 9
           },
           {
-            "id": "Ugz-71ljdnysevVsXxR4AaABAg",
-            "texto": "KICILOF..D3LINCUENTEEEE",
-            "likes": 5
+            "id": "UgxnM2U50PxFAG0zAC54AaABAg",
+            "texto": "me caigo de culo, una mina que estuvo con moreno enseñandole a Axel Kicillof como tiene que ser candidato a presidente jajajaja cuando a moreno no lo voto nadie",
+            "likes": 8
           }
         ]
       },
       "revisables": [
         {
-          "id": "Ugya6V1oAYrm1uBShF14AaABAg",
-          "texto": "La verdad no se como Kicillof pudo llegar a Gobernador, la pcia. es un desastre con ese tipo de gente.-",
-          "likes": 30,
-          "s": "NEG"
+          "id": "UgyxFOJ9z7iQze6mEEZ4AaABAg",
+          "texto": "Axel Kicillof presidente!!! Sin dedos! El peronismo lo apoya!!!",
+          "likes": 43,
+          "s": "POS"
         },
         {
-          "id": "UgwzJwkPa62YlM8NwFl4AaABAg",
-          "texto": "Dios Mio!!!! Este energumeno de Kicillof, que hizo? 7 años..la PESADILLA es este nefasto desgobernadot",
-          "likes": 11,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugz-71ljdnysevVsXxR4AaABAg",
-          "texto": "KICILOF..D3LINCUENTEEEE",
-          "likes": 5,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyrYhLi94-jdjfXeXh4AaABAg",
-          "texto": "Cuando asuma Kicillof se deben hacer acuerdos con , China, Rusia, Irán, México,  Brasil....y todos los que tumbaron al imperio artificial (I A)..... y ponerse a producir...y dejarse de especular...con el dolar ..que para lo unico que sirve es para tener sometidos a países como el nuestro...a traves del FMI.....",
-          "likes": 5,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzTcgr2BOeKXqCxJgJ4AaABAg",
-          "texto": "No creo haya una persona más inútil que Kicillof  tengo terror de que vuelvan!",
-          "likes": 5,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyrMot2BVsbm7WNUqt4AaABAg",
-          "texto": "Nunca votaría a Kicillof pero estoy de acuerdo con el control de aportes y blanqueo de empleados, estoy jubilado, cobro casi la mínima, trabajé 18 años en una empresa importante la que hacía todos los aportes, la empresa quebró y tuve otros empleos, cobrando parte en blanco y parte en negro, en otras todo en negro, esto me perjudicó en la jubilación y ahora estoy tramitando en ANSES la revisión de",
-          "likes": 5,
-          "s": "NEG"
-        },
-        {
-          "id": "UgxaJKSE7Q_l36SdTot4AaABAg",
-          "texto": "Devolver los 2 dos billones de pesos que le debes a la pcia de buenos aires que maneja kicilof",
-          "likes": 3,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyoWi4yEuIrXgax4gN4AaABAg",
-          "texto": "Que ridiculo es este Kicillof, encima se deja la patilla pensando de que el piensa como un prócer! RIDICULO TOTAL!!!",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugy0HRGIpBQOGS5f18t4AaABAg",
-          "texto": "Kicillof, ocupate de la provincia de Buenos Aires... La inseguridad ya no se soporta. Y los medios ensobrados NI UNA PALABRA .. Vergonzoso ...",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyAa90iFfSrTYv_-IB4AaABAg",
-          "texto": "Que verguenza que la unica opción del peronismo pareciera ser Kicillof. Saca esperanza.",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyA6e-qM9E3SIGeaFd4AaABAg",
-          "texto": "No se puede esperar demasiado si se habla de Kiciloff.",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyCPHtceIThHTbQ4l54AaABAg",
-          "texto": "EL GOBERNADOR \"SOSTUVO\", \"DESTACA\", \"CUESTIONA\" Y EXPLICA QUE....    EN NINGUN PARTE DICE DE PONERSE LA CAMISETA DE ALGO, NI DE HACER ALGO.  \nEste vídeo muestra al gobernador de la provincia de Buenos Aires, Axel Kicillof, durante un acto en la zona de Bahía Blanca y Rosales. A continuación, los puntos clave de su discurso:\r\n\r\nModelo de desarrollo: Kicillof sostiene que Argentina no debe limitarse",
-          "likes": 1,
+          "id": "Ugw1IiUT5axu7n-8H3Z4AaABAg",
+          "texto": "Yo voto Kicilloff",
+          "likes": 39,
           "s": "NEU"
         },
         {
-          "id": "UgysCfHwJ5D726F3j_t4AaABAg",
-          "texto": "Roberto, que todo aumenta y seguirá aumentando ya lo requetesé, lo que me interesa (Mucho) es qué pasa con Axel Kicillof. Lo veo en el título pero voy por más de la mitad y sigo escuchando desastres económicos.",
-          "likes": 1,
+          "id": "UgxMu_d14KHu4taLtIN4AaABAg",
+          "texto": "Basta de a dedos! Axel Kicillof mi presidente",
+          "likes": 21,
           "s": "NEG"
         },
         {
-          "id": "Ugw3o8IZvFitD9FVi5R4AaABAg",
-          "texto": "Kicillof que cambie su manera de ver la economía, le va a pasar lo mismo que Alberto. Que no hable más en nombre del peronismo, si no va a seguir un plan económico peronista.",
-          "likes": 1,
-          "s": "NEG"
+          "id": "UgzQkpvlxMzGLi-Wrsl4AaABAg",
+          "texto": "EL PERONISMO QUEREMOS CANDIDATO JOVEN. Y NOS GUSTA AXEL KICILLOF. ❤️🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷",
+          "likes": 11,
+          "s": "NEU"
         },
         {
-          "id": "Ugy0kJwQrb_ItgmDyQ14AaABAg",
-          "texto": "Kicillof para presidente! Junto con Julia  Strada…saludos desde México, los seguimos",
-          "likes": 1,
+          "id": "Ugw3IeYGbkUGMFXRvMB4AaABAg",
+          "texto": "Bien ahí , Rosario y Rial, Kicillof , es el mejor de los nuestros ❤❤❤",
+          "likes": 9,
           "s": "POS"
+        },
+        {
+          "id": "UgwuMx_f70GrxOYvou14AaABAg",
+          "texto": "Desde qué lugar vos podés hablar de Axel kicillof si te ofrecen un cargo estás corriendo",
+          "likes": 9,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxnM2U50PxFAG0zAC54AaABAg",
+          "texto": "me caigo de culo, una mina que estuvo con moreno enseñandole a Axel Kicillof como tiene que ser candidato a presidente jajajaja cuando a moreno no lo voto nadie",
+          "likes": 8,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwF0GKDYkGNK8BGlad4AaABAg",
+          "texto": "Voto  Axel Kicillof",
+          "likes": 7,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugwdulf0Gd5ZuTJ5enV4AaABAg",
+          "texto": "El problema de Kicillof es lo que piensa económicamente, no habla de industrializar el país, y está muy cerca de China.\nMuy interesante todo lo que dijo Mayra.",
+          "likes": 6,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugz0z37s-ekLUo07fZl4AaABAg",
+          "texto": "Nadie piensa  que gracias  a Kicilof estamos pasando esta malaria. Al desdoblar le dio tiempo a a Trump  a meter la cuchara y perdimos en el Congreso",
+          "likes": 2,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxKQpIth2x93nSxzGh4AaABAg",
+          "texto": "Según quién es esa encuesta?.... Kicillof va a perder en su propia provincia.... Si es un desastre.... 8 años y no hizo nada en la pcia de BS as.... Es lo peor que le pasó a la provincia",
+          "likes": 2,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxTmJxSRO9UKHCo5nR4AaABAg",
+          "texto": "Es que kiciloff representa el progresismo más rancio de los gobiernos socialistas. No tiene un solo pelo de peronista.",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxzkP-jYDaKK3Pa4Nt4AaABAg",
+          "texto": "Que destruyó a Kicillof? Exagerado!",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwChwkFDNqZUgpW6jl4AaABAg",
+          "texto": "Lo unico rojo que puede mostrar Kicillof es su comunismo!",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugw8GXXVYNaZ5xxrOzV4AaABAg",
+          "texto": "Kicillof presidente! No me gustan los políticos q hablan con groserías. Saludos desde NYC",
+          "likes": 0,
+          "s": "NEG"
         }
       ],
       "emociones": {
-        "alegria": 1,
+        "alegria": 3,
         "tristeza": 1,
-        "enojo": 9,
+        "enojo": 10,
         "sorpresa": 0,
-        "asco": 3,
+        "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 13
+        "sin_emocion_clara": 20
       },
-      "agresivos": 1,
+      "agresivos": 0,
       "ponderado_likes": {
-        "POS": 4,
-        "NEG": 100,
-        "NEU": 5
+        "POS": 56,
+        "NEG": 75,
+        "NEU": 63
       },
       "alcance": {
         "videos": 40,
-        "vistas": 366855,
-        "likes_videos": 6453
+        "vistas": 567614,
+        "likes_videos": 8687
       },
       "polemica": {
-        "respuestas": 12,
-        "promedio": 0.44,
+        "respuestas": 30,
+        "promedio": 0.88,
         "mas_discutido": {
-          "texto": "La verdad no se como Kicillof pudo llegar a Gobernador, la pcia. es un desastre con ese tipo de gente.-",
-          "respuestas": 3
+          "texto": "El problema de Kicillof es lo que piensa económicamente, no habla de industrializar el país, y está muy cerca de China.\nMuy interesante todo lo que dijo Mayra.",
+          "respuestas": 14
         }
       },
       "titulos": {
-        "POS": 3,
-        "NEG": 18,
-        "NEU": 13
+        "POS": 4,
+        "NEG": 17,
+        "NEU": 18
       },
       "temas": [
         [
-          "buenos",
-          3
-        ],
-        [
-          "provincia",
-          3
-        ],
-        [
-          "aires",
-          3
-        ],
-        [
           "presidente",
-          3
+          6
+        ],
+        [
+          "candidato",
+          5
         ],
         [
           "peronismo",
           3
         ],
         [
-          "gobernador",
+          "voto",
+          3
+        ],
+        [
+          "basta",
           2
         ],
         [
-          "canal",
+          "kicilloff",
           2
         ],
         [
-          "muerta",
+          "pasando",
           2
         ],
         [
-          "importante",
+          "peronista",
           2
         ],
         [
-          "ponerse",
+          "progresismo",
           2
         ],
         [
-          "trabajo",
+          "aunque",
           2
         ],
         [
-          "vaca",
+          "rato",
+          2
+        ],
+        [
+          "bueno",
           2
         ]
       ]
     },
     "Macri": {
       "videos": 40,
-      "comentarios": 11,
+      "comentarios": 33,
       "pocos_datos": true,
       "canales": {
-        "El lado B ": 4,
-        "LA NACION": 3,
-        "A24com": 1,
-        "Comunidad Jorge Macri ": 1,
-        "CLARÍN": 1,
-        "Revolución Popular Noticias": 1
+        "Herederos Xeneizes": 16,
+        "Ensalada Rusa": 14,
+        "LA ROSCA Y LA PELOTA": 3
       },
       "videos_descartados": {
         "ya_analizado": 0,
         "canal_extranjero": 0,
-        "canal_oficial": 3
+        "canal_oficial": 5
       },
       "comentarios_descartados": {
-        "ya_contado": 8,
-        "menciona_otros": 8,
+        "ya_contado": 7,
+        "menciona_otros": 24,
         "mismo_autor": 0,
-        "texto_repetido": 0,
-        "cuenta_nueva": 2,
-        "tope_canal": 0,
-        "ironia": 3
+        "texto_repetido": 2,
+        "cuenta_nueva": 3,
+        "tope_canal": 87,
+        "ironia": 9
       },
       "videos_destacados": [
         {
-          "titulo": "“Milei va a pasar, como lo hizo Macri; en cambio, Cristina es una referente incluso sin dar notas”",
-          "canal": "Argentina 12",
-          "url": "https://www.youtube.com/watch?v=sCnOOeiCuUk",
-          "comentarios": 115,
-          "vistas": 27564
+          "titulo": "La insólita crítica de Mauricio Macri a Riquelme! #bocajuniors  #macri  #riquelme",
+          "canal": "Herederos Xeneizes",
+          "url": "https://www.youtube.com/watch?v=DJi-3B1urOE",
+          "comentarios": 596,
+          "vistas": 103016
         },
         {
-          "titulo": "El Gallego Ríos Seoane: poder, millones y una historia criminal",
-          "canal": "El lado B ",
-          "url": "https://www.youtube.com/watch?v=li0NycvnqIg",
-          "comentarios": 106,
-          "vistas": 92344
+          "titulo": "SANTIAGO CÚNEO, el  peronista que apoyó a Macri en 2015, Fantino lo quiere instalar como referente",
+          "canal": "LA ROSCA Y LA PELOTA",
+          "url": "https://www.youtube.com/watch?v=z_uHCQjOcCE",
+          "comentarios": 191,
+          "vistas": 31833
         },
         {
-          "titulo": "“Caputo y Macri robaron tanta plata, ¿para qué quieren tanto?”",
-          "canal": "Argentina 12",
-          "url": "https://www.youtube.com/watch?v=XcJpEx8Db-g",
-          "comentarios": 72,
-          "vistas": 32747
+          "titulo": "Larreta sin filtro: la traición del PRO, el pacto con el peronismo y Jorge Macri | Ensalada Rusa",
+          "canal": "Ensalada Rusa",
+          "url": "https://www.youtube.com/watch?v=rxhXbNROgLY",
+          "comentarios": 169,
+          "vistas": 26425
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "Ugyy6peVj5eC5tEzOtB4AaABAg",
-            "texto": "Perfecto lo de Pietragalla, es hora de sacar al macri MAFIA.",
-            "likes": 5
-          },
-          {
-            "id": "Ugw0MZLrV4rzjudKKhZ4AaABAg",
-            "texto": "Gracias Jorge Macri",
-            "likes": 1
+            "id": "Ugw5EqxQ8jFj8VPlxb94AaABAg",
+            "texto": "macri que hable de su gestión desgobernando el país , ahí tiene mucho que explicar.\nGRACIAS !! ROMÁN",
+            "likes": 61
           }
         ],
         "negativos": [
           {
-            "id": "UgwtBkfFupiexI_wJ0N4AaABAg",
-            "texto": "Macri siempre está en la corrupcion....!!!!",
-            "likes": 2
+            "id": "Ugwa4inLC7moyt14oWJ4AaABAg",
+            "texto": "Macri. Sos la peor corrupción nacional!!!",
+            "likes": 36
           },
           {
-            "id": "Ugx9ywOGPVWAS0f974d4AaABAg",
-            "texto": "Mauricio Macri, que pidió 45 mil millones de dólares para ganar una elección y aún asi perdió",
-            "likes": 1
+            "id": "UgxLACacV78A4Hj67Up4AaABAg",
+            "texto": "Mafia macri nunca va a ir PRESOS",
+            "likes": 13
           },
           {
-            "id": "Ugx6iB59q4fJzA0ZdqJ4AaABAg",
-            "texto": "Qué raro Macri nadando en el lodo de la corrupción y los negociados. Pero está chequeado este informe?",
-            "likes": 1
+            "id": "UgyicvRtfs6G41wteZx4AaABAg",
+            "texto": "Este tipo es Macrista, es el candidato de Mauricio, no jodan con el lavado de imagen, porq se sabe que Mauri no lo quiere al primo. No hay que creerle nada a este pelado nefasto",
+            "likes": 12
           }
         ]
       },
       "revisables": [
         {
-          "id": "Ugyy6peVj5eC5tEzOtB4AaABAg",
-          "texto": "Perfecto lo de Pietragalla, es hora de sacar al macri MAFIA.",
-          "likes": 5,
+          "id": "Ugw5EqxQ8jFj8VPlxb94AaABAg",
+          "texto": "macri que hable de su gestión desgobernando el país , ahí tiene mucho que explicar.\nGRACIAS !! ROMÁN",
+          "likes": 61,
           "s": "POS"
         },
         {
-          "id": "UgwtBkfFupiexI_wJ0N4AaABAg",
-          "texto": "Macri siempre está en la corrupcion....!!!!",
+          "id": "Ugwa4inLC7moyt14oWJ4AaABAg",
+          "texto": "Macri. Sos la peor corrupción nacional!!!",
+          "likes": 36,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxLACacV78A4Hj67Up4AaABAg",
+          "texto": "Mafia macri nunca va a ir PRESOS",
+          "likes": 13,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyicvRtfs6G41wteZx4AaABAg",
+          "texto": "Este tipo es Macrista, es el candidato de Mauricio, no jodan con el lavado de imagen, porq se sabe que Mauri no lo quiere al primo. No hay que creerle nada a este pelado nefasto",
+          "likes": 12,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugyq2rFBVd_S0qgQNUB4AaABAg",
+          "texto": "Macri anti Riquelme quiere que boca pierda para poder privatizar clubes y hacer negocios personales",
+          "likes": 12,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugx-OkzXtKr1ykBCsBp4AaABAg",
+          "texto": "Es que vos ?? Macri , no jugadores a nada , el si ? Román se puso el equipo a el hombro y ganó todo",
+          "likes": 9,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugx_G_oI7VdyEWalLCN4AaABAg",
+          "texto": "Macri deberia estar en cana",
+          "likes": 7,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugx7cCxKlSoTrFvILtd4AaABAg",
+          "texto": "que tienen en ña cabeza los cabas para votar al negroide macri?  este hombre no es un carmelita pero mejor q el macroide!",
+          "likes": 7,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugyi8ZKI_vygdz9uB1l4AaABAg",
+          "texto": "La diferencia es que Román jugó en Boca, en cambio Macri robo en Boca",
+          "likes": 5,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugz5K321q8M0t6yJmYB4AaABAg",
+          "texto": "Lo gano bianchi y roman. Macri soberbio no sos ni los cordones de roman. Hiciste mucho daño estos ultimos años con tu mano negra para que boca no gane usando tu poder en fifa. Eso no olvidamos . Sos vos y vos y vos.....",
+          "likes": 4,
+          "s": "NEG"
+        },
+        {
+          "id": "UgzZx_4pgh1OswOpz3N4AaABAg",
+          "texto": "Jorge Macri Debe RENUNCIAR",
           "likes": 2,
           "s": "NEG"
         },
         {
-          "id": "Ugx9ywOGPVWAS0f974d4AaABAg",
-          "texto": "Mauricio Macri, que pidió 45 mil millones de dólares para ganar una elección y aún asi perdió",
-          "likes": 1,
+          "id": "Ugz48rso3GY-Fi-jGGN4AaABAg",
+          "texto": "Larrets no es de mi agrado pero tiene mucha razón. El OLOR A PIS, la VIOLENCIA no van más. \nFuera Macri !",
+          "likes": 2,
           "s": "NEG"
         },
         {
-          "id": "Ugw0MZLrV4rzjudKKhZ4AaABAg",
-          "texto": "Gracias Jorge Macri",
-          "likes": 1,
-          "s": "POS"
-        },
-        {
-          "id": "Ugx6iB59q4fJzA0ZdqJ4AaABAg",
-          "texto": "Qué raro Macri nadando en el lodo de la corrupción y los negociados. Pero está chequeado este informe?",
-          "likes": 1,
+          "id": "UgwfQQzNOu_7CMv7JhJ4AaABAg",
+          "texto": "Lamentable elcomentario de Macri\nEl club esta mas alla de Riquelme y Macri",
+          "likes": 2,
           "s": "NEG"
         },
         {
-          "id": "UgzfTRvq28IKk1VpIDp4AaABAg",
-          "texto": "La impunidad de Mauricio Macri es increíble",
-          "likes": 1,
-          "s": "NEG"
+          "id": "UgxCRUYloP1u_NZCSvR4AaABAg",
+          "texto": "Macri sigue con la guerra personal contra Román. Primero está BOCA 💙💛💙",
+          "likes": 2,
+          "s": "NEU"
         },
         {
-          "id": "UgzP3ytDX-pL6cOuJBp4AaABAg",
-          "texto": "EL DOCUMENTAL SE LLAMA SOY LA VÍCTIMA, LA CULPA LA TIENE LA GENTE QUE NO ME ENTENDIÓ? ESTUVO LOS DOS PRIMEROS AÑOS PASEANDO LA camiseta de voka POR TODOS LADOS!! TUVO EL BENEFICIO QUE NUNGUN PRESIDENTE NO peronista TUVO, NACION, PROVINCIA Y CAPITAL, Y TODO EL APOYO DE LOS ARGENTINOS HONESTOS (SOMOS LA MAYORÍA!!) ASI Y TODO FRACASÓ, LOS COBARDES NO HACEN HISTORIA, Y macri ES EL MEJOR EJEMPLO!!!",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzzUGVI-Nsfh-PccIt4AaABAg",
-          "texto": "Macri un tibio, fue mas kuka que pro.",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwRF5kWiQ09-oV2M-R4AaABAg",
-          "texto": "Macri un cobarde que se dejo intimidar por el peronismo",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugyx3n_DvIxyRR6BRI14AaABAg",
-          "texto": "Macri era la gran esperanza de cambio, pero no tuvo huevos para gobernar. No supo frenar al peronismo golpista.",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgxfC1Hy82f0WX0YD594AaABAg",
-          "texto": "Macri siempre quiso los terrenos del club, incluso cuando ya era jefe de gobierno. Era su verdadero objetivo y el informe no lo menciona.",
-          "likes": 0,
+          "id": "UgzQYYeLqbuwo0L0pkN4AaABAg",
+          "texto": "Macri,así como ganó,lo condenó la conspiración de su gente con el caso 'pimienta',favoreciendo a River.\nSerá más fuerte su origen en común con Donofrio?",
+          "likes": 2,
           "s": "NEG"
         }
       ],
       "emociones": {
         "alegria": 0,
-        "tristeza": 0,
-        "enojo": 5,
-        "sorpresa": 2,
+        "tristeza": 1,
+        "enojo": 15,
+        "sorpresa": 0,
         "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 4
+        "sin_emocion_clara": 17
       },
-      "agresivos": 0,
+      "agresivos": 1,
       "ponderado_likes": {
-        "POS": 8,
-        "NEG": 14,
-        "NEU": 0
+        "POS": 62,
+        "NEG": 138,
+        "NEU": 20
       },
       "alcance": {
         "videos": 40,
-        "vistas": 267555,
-        "likes_videos": 4502
+        "vistas": 315651,
+        "likes_videos": 8888
       },
       "polemica": {
-        "respuestas": 6,
-        "promedio": 0.55,
+        "respuestas": 9,
+        "promedio": 0.27,
         "mas_discutido": {
-          "texto": "Qué raro Macri nadando en el lodo de la corrupción y los negociados. Pero está chequeado este informe?",
-          "respuestas": 2
+          "texto": "Macri. Sos la peor corrupción nacional!!!",
+          "respuestas": 3
         }
       },
       "titulos": {
-        "POS": 0,
-        "NEG": 15,
-        "NEU": 18
+        "POS": 1,
+        "NEG": 13,
+        "NEU": 21
       },
       "temas": [
         [
-          "tuvo",
+          "roman",
+          6
+        ],
+        [
+          "boca",
+          5
+        ],
+        [
+          "gano",
+          3
+        ],
+        [
+          "negocios",
+          3
+        ],
+        [
+          "riquelme",
+          3
+        ],
+        [
+          "club",
+          3
+        ],
+        [
+          "tipo",
           2
         ],
         [
-          "peronismo",
+          "pelado",
           2
         ],
         [
@@ -1091,1597 +1149,1205 @@
           2
         ],
         [
-          "informe",
+          "caba",
           2
         ],
         [
-          "primeros",
-          1
+          "diferencia",
+          2
         ],
         [
-          "estuvo",
-          1
-        ],
-        [
-          "capital",
-          1
-        ],
-        [
-          "entendio",
-          1
-        ],
-        [
-          "beneficio",
-          1
-        ],
-        [
-          "mayoria",
-          1
-        ],
-        [
-          "ejemplo",
-          1
-        ],
-        [
-          "lados",
-          1
+          "cabeza",
+          2
         ]
       ]
     },
     "Bullrich": {
       "videos": 40,
-      "comentarios": 12,
+      "comentarios": 16,
       "pocos_datos": true,
       "canales": {
-        "Revolución Popular Noticias": 10,
-        "CLARÍN": 1,
-        "Crónica TV": 1
+        "Revolución Popular Noticias": 4,
+        "El Destape": 4,
+        "Radio Mitre": 3,
+        "CLARÍN": 2,
+        "Break Point Noticias": 1,
+        "Ciudadano news": 1,
+        "Perfil": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
         "canal_extranjero": 0,
-        "canal_oficial": 0
+        "canal_oficial": 2
       },
       "comentarios_descartados": {
-        "ya_contado": 1,
-        "menciona_otros": 4,
-        "mismo_autor": 0,
+        "ya_contado": 4,
+        "menciona_otros": 10,
+        "mismo_autor": 1,
         "texto_repetido": 0,
-        "cuenta_nueva": 2,
+        "cuenta_nueva": 0,
         "tope_canal": 0,
-        "ironia": 9
+        "ironia": 5
       },
       "videos_destacados": [
-        {
-          "titulo": "Santilli chicaneó en el Senado con una frase de Bullrich: \"Ahora el que las hace las paga\"",
-          "canal": "LA NACION",
-          "url": "https://www.youtube.com/watch?v=MplkgfDF7hc",
-          "comentarios": 172,
-          "vistas": 23928
-        },
-        {
-          "titulo": "¡¡¡ESTO ES TERRIBLE!!! PARECE FICCIÓN, PERO NO LO ES...",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=qfqJlusQv60",
-          "comentarios": 145,
-          "vistas": 77657
-        },
         {
           "titulo": "\"¿Patricia mide bien? ¡Afuera!\", el comentario de Mayans que hizo reír a Bullrich",
           "canal": "CLARÍN",
           "url": "https://www.youtube.com/watch?v=y2mhe4MAIss",
-          "comentarios": 93,
-          "vistas": 40726
+          "comentarios": 152,
+          "vistas": 55532
+        },
+        {
+          "titulo": "\"A mover el culo\" El video que publicó Patricia Bullrich tras la sesión del senado ayer",
+          "canal": "LA NACION",
+          "url": "https://www.youtube.com/watch?v=I7zNcZaBPng",
+          "comentarios": 78,
+          "vistas": 18863
+        },
+        {
+          "titulo": "BOMBA DE HEGUIER: ¿BULLRICH ANTICIPÓ SU CANDIDATURA?",
+          "canal": "El Destape",
+          "url": "https://www.youtube.com/watch?v=GOuGfTRPDP0",
+          "comentarios": 64,
+          "vistas": 34309
         }
       ],
       "ejemplos": {
-        "positivos": [],
+        "positivos": [
+          {
+            "id": "UgxXZ1u3X-MCSmQ1xYJ4AaABAg",
+            "texto": "Bullrich es tal vez una de las mujeres de la política,más inteligente que tiene nuestro país!",
+            "likes": 0
+          }
+        ],
         "negativos": [
           {
-            "id": "Ugwtn1j2Ukk11-yoQlR4AaABAg",
-            "texto": "Que le pasa a 🦆 criollo Bullrich dice paralo se ve que no le gusta lo que está diciendo senador jajaja la verdad le molesta",
-            "likes": 9
+            "id": "UgxByBwiksb-INwQOGp4AaABAg",
+            "texto": "Bullrich es una amoral acomodaticia q lo único q cuida es su propia ventaja. Y p eso solo alguien sin principios ni ideales como ella !! Lo grave es la gente q la vota !!",
+            "likes": 13
           },
           {
-            "id": "UgwLkhwQrKAEn41M0_R4AaABAg",
-            "texto": "Esta sinvergüenza de BULLRICH  .... CUANTO CINISMO 😡 Y SANTILLI OTRO MENTIROSO,  SE CREEN QUE SOMOS IDIOTAS 😠😠😠😠😠😠",
-            "likes": 4
+            "id": "Ugz-liA96KL060ND3ix4AaABAg",
+            "texto": "Bullrich cínica.\nRecuerden todas las chanchadas que hizo como ministra de trabajo.\nComo recorto jubilaciones,  etc,etc...\nY ahora haciendo negocio con las armas.",
+            "likes": 13
           },
           {
-            "id": "UgzYWbRZLpMVwFYC5Qd4AaABAg",
-            "texto": "Bullrich es el chuky del Senado y nadie ha pedido que la retiren 😖😡🤮",
-            "likes": 3
+            "id": "UgyfrA8t7tSlgUVtRFB4AaABAg",
+            "texto": "Bullrich se te terminó tu sueño de ser CANDIDATA a PRESIDENTA, tenés unas ganas de irte como en 1999 y 2001, vas a VOLVER al PRO...ES INCREÍBLE que la sigan votando después del 13%, Caso Maldonado y Nahuel",
+            "likes": 11
           }
         ]
       },
       "revisables": [
         {
-          "id": "Ugwtn1j2Ukk11-yoQlR4AaABAg",
-          "texto": "Que le pasa a 🦆 criollo Bullrich dice paralo se ve que no le gusta lo que está diciendo senador jajaja la verdad le molesta",
-          "likes": 9,
+          "id": "UgxByBwiksb-INwQOGp4AaABAg",
+          "texto": "Bullrich es una amoral acomodaticia q lo único q cuida es su propia ventaja. Y p eso solo alguien sin principios ni ideales como ella !! Lo grave es la gente q la vota !!",
+          "likes": 13,
           "s": "NEG"
         },
         {
-          "id": "UgxM0Oxjr7biKy-1tUF4AaABAg",
-          "texto": "Bullrich se Imola por la causa",
-          "likes": 5,
+          "id": "Ugz-liA96KL060ND3ix4AaABAg",
+          "texto": "Bullrich cínica.\nRecuerden todas las chanchadas que hizo como ministra de trabajo.\nComo recorto jubilaciones,  etc,etc...\nY ahora haciendo negocio con las armas.",
+          "likes": 13,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyfrA8t7tSlgUVtRFB4AaABAg",
+          "texto": "Bullrich se te terminó tu sueño de ser CANDIDATA a PRESIDENTA, tenés unas ganas de irte como en 1999 y 2001, vas a VOLVER al PRO...ES INCREÍBLE que la sigan votando después del 13%, Caso Maldonado y Nahuel",
+          "likes": 11,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwEv4g6m8KiDi3wxf14AaABAg",
+          "texto": "MÍ RESPETO A UD. DRA. BULLRICH!...🇦🇷..",
+          "likes": 2,
           "s": "NEU"
         },
         {
-          "id": "UgwLkhwQrKAEn41M0_R4AaABAg",
-          "texto": "Esta sinvergüenza de BULLRICH  .... CUANTO CINISMO 😡 Y SANTILLI OTRO MENTIROSO,  SE CREEN QUE SOMOS IDIOTAS 😠😠😠😠😠😠",
-          "likes": 4,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzYWbRZLpMVwFYC5Qd4AaABAg",
-          "texto": "Bullrich es el chuky del Senado y nadie ha pedido que la retiren 😖😡🤮",
-          "likes": 3,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugyp5qrHlppZv63YOjR4AaABAg",
-          "texto": "Qué  vergüenza Bullrich!!!!",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugx7MeC49P_GuAmN3Dx4AaABAg",
-          "texto": "Paralo????porq Bullrich?",
-          "likes": 2,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugx_wpSCJ4zRWOU8hEp4AaABAg",
-          "texto": "Si Bullrich q t pongan un muñeco q muestre la   decidía maliciosa d este gobierno es \" falta d seriedad\" y q uds. ignoren  la salud d los niños es falta d humanidad. Uds son representantes del pueblo y en democracia NO HAY nada superior al pueblo ególatra !!!",
+          "id": "UgxxPbv7IfPrVDEimKh4AaABAg",
+          "texto": "Qué Bullrich que no se Ilusione xq no queremos más represión eso no es democracia",
           "likes": 1,
           "s": "NEG"
         },
         {
-          "id": "Ugw2Wr49Z9OwaE3JbQZ4AaABAg",
-          "texto": "Que horror! Bullrich.\n..se nota muchoooo!",
+          "id": "Ugzi3pqcqGlShrX74k94AaABAg",
+          "texto": "Se le subió la soberbia a Patricia Bullrich le gusta pegar así cómo mando a golpear a los abuelos",
           "likes": 1,
           "s": "NEG"
         },
         {
-          "id": "UgxTbqSeFw2y7UobQC14AaABAg",
-          "texto": "Muy mentirosa la Sra. Bullrich...!!! Y desde siempre...!!!",
+          "id": "UgwP9HrkDOoRhkLU9f54AaABAg",
+          "texto": "PURO PERONISMO... MAYANS, BULLRICH Y VILLAROEL!!!",
           "likes": 1,
           "s": "NEG"
         },
         {
-          "id": "Ugza_VmyGwTC1F5a8gN4AaABAg",
-          "texto": "Bullrich Vas a Reventar",
+          "id": "UgxPNWzIYKFNaJGTA5F4AaABAg",
+          "texto": "Quedemos tranquilos que la Sra Bullrich en cualquier momento lo va a traicionar a este mamarracho de presidente.",
           "likes": 0,
           "s": "NEG"
         },
         {
-          "id": "UgzLm56inrSXxxCCTrJ4AaABAg",
-          "texto": "Bullrich que persona desagradable, no veo la hora de que se vaya a su casa.",
+          "id": "UgxFNzGQ6-rgLWOmMd54AaABAg",
+          "texto": "Y vos bullrich, ni siquiera eso, a vos si volvemos te espera que empieces a pagar una a una las que venís haciendo, desde tus comienzos cuando infiltrada en montoneros entregabas a tus compañeros.",
           "likes": 0,
           "s": "NEG"
         },
         {
-          "id": "UgzdT1XoN0EhpMHi39R4AaABAg",
-          "texto": "Para muestra basta un botón, decía mi abuela. Acá queda expuesta Bullrich, vean quién es quién,  es tan hdp como el resto de la gente de éste gobierno",
+          "id": "Ugzbc-dw0SHhWd0oRjt4AaABAg",
+          "texto": "Miley tiene que bajarse del caballo, pactar acuerdos...Bullrich si o si  por  fuera y Lacunza con su figura intachable sera un gran catalizador de votantes. \nLo que más me enoja,  no se aprendió",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxXZ1u3X-MCSmQ1xYJ4AaABAg",
+          "texto": "Bullrich es tal vez una de las mujeres de la política,más inteligente que tiene nuestro país!",
+          "likes": 0,
+          "s": "POS"
+        },
+        {
+          "id": "Ugy407SOamJCtB_XrIN4AaABAg",
+          "texto": "Repito la necesidad de que elk presidente eche a Bullrich ya antes de que cause mas daño - Tiene tufo a PRO el negociado sobre los intereses nacionales - Mas de lo mismo",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwRMM8lar4iEKFJf2l4AaABAg",
+          "texto": "Bullrich no tiene ni que soñar, con ser presidente. Tiene cuentas pendientes, con la JUSTICIA.",
+          "likes": 0,
+          "s": "NEU"
+        },
+        {
+          "id": "UgzSRK5-AN0g8GqrXfp4AaABAg",
+          "texto": "Mayans es un payaso y Bullrich se le cagó de risa en la cara. 😂😂😂",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyNHQMyXDuruQIEdrh4AaABAg",
+          "texto": "Esta Bullrich no tiene respecto",
           "likes": 0,
           "s": "NEG"
         }
       ],
       "emociones": {
-        "alegria": 0,
+        "alegria": 1,
         "tristeza": 0,
-        "enojo": 7,
-        "sorpresa": 1,
+        "enojo": 12,
+        "sorpresa": 0,
         "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 4
+        "sin_emocion_clara": 3
       },
-      "agresivos": 2,
+      "agresivos": 3,
       "ponderado_likes": {
-        "POS": 0,
-        "NEG": 34,
-        "NEU": 6
+        "POS": 1,
+        "NEG": 52,
+        "NEU": 5
       },
       "alcance": {
         "videos": 40,
-        "vistas": 429303,
-        "likes_videos": 6099
+        "vistas": 455410,
+        "likes_videos": 6569
       },
       "polemica": {
-        "respuestas": 1,
-        "promedio": 0.08,
+        "respuestas": 2,
+        "promedio": 0.12,
         "mas_discutido": {
-          "texto": "Esta sinvergüenza de BULLRICH  .... CUANTO CINISMO 😡 Y SANTILLI OTRO MENTIROSO,  SE CREEN QUE SOMOS IDIOTAS 😠😠😠😠😠😠",
+          "texto": "Bullrich es tal vez una de las mujeres de la política,más inteligente que tiene nuestro país!",
           "respuestas": 1
         }
       },
       "titulos": {
-        "POS": 1,
-        "NEG": 12,
-        "NEU": 25
+        "POS": 2,
+        "NEG": 17,
+        "NEU": 21
       },
       "temas": [
         [
-          "gobierno",
+          "presidente",
+          3
+        ],
+        [
+          "haciendo",
           2
         ],
         [
-          "paralo",
+          "presidenta",
           2
         ],
         [
-          "chuky",
+          "mayans",
+          2
+        ],
+        [
+          "quedemos",
           1
         ],
         [
-          "senado",
+          "cualquier",
           1
         ],
         [
-          "retiren",
+          "tranquilos",
           1
         ],
         [
-          "pedido",
+          "traicionar",
           1
         ],
         [
-          "nadie",
+          "momento",
           1
         ],
         [
-          "muneco",
+          "mamarracho",
           1
         ],
         [
-          "humanidad",
+          "unico",
           1
         ],
         [
-          "representantes",
-          1
-        ],
-        [
-          "salud",
-          1
-        ],
-        [
-          "democracia",
+          "ideales",
           1
         ]
       ]
     },
     "Cristina": {
       "videos": 40,
-      "comentarios": 46,
+      "comentarios": 42,
       "pocos_datos": true,
       "canales": {
-        "Revolución Popular Noticias": 18,
-        "Argentina 12": 11,
-        "La Radio MAK": 10,
-        "Instituto Patria": 2,
-        "LA NACION": 1,
-        "Mate con Mote": 1,
-        "NewsDigitales": 1,
+        "Argentina 12": 15,
+        "Break Point Noticias": 10,
+        "Ensalada Rusa": 9,
+        "Agarrá La Pala": 3,
+        "Revolución Popular Noticias": 2,
         "El Peluca Milei": 1,
-        "Épico show": 1
+        "The Soul Predicciones": 1,
+        "EDN": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
-        "canal_extranjero": 2,
+        "canal_extranjero": 1,
         "canal_oficial": 0
       },
       "comentarios_descartados": {
-        "ya_contado": 63,
-        "menciona_otros": 48,
-        "mismo_autor": 24,
-        "texto_repetido": 12,
-        "cuenta_nueva": 4,
-        "tope_canal": 143,
-        "ironia": 24
+        "ya_contado": 1,
+        "menciona_otros": 15,
+        "mismo_autor": 5,
+        "texto_repetido": 0,
+        "cuenta_nueva": 3,
+        "tope_canal": 14,
+        "ironia": 22
       },
       "videos_destacados": [
         {
-          "titulo": "¿Cristina Kirchner candidata?: para Daniel Llermanos, la expresidenta \"ganaría en primera vuelta\"",
-          "canal": "Argentina 12",
-          "url": "https://www.youtube.com/watch?v=D4KnMQRvIKU",
-          "comentarios": 486,
-          "vistas": 195876
+          "titulo": "WADO DE PEDRO QUEDÓ EN RIDICULO",
+          "canal": "Break Point Noticias",
+          "url": "https://www.youtube.com/watch?v=bfdj9697uN8",
+          "comentarios": 1287,
+          "vistas": 149080
         },
         {
-          "titulo": "Cristina Pérez fué completamente DOMADA en VIVO",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=HCqtMGB8G_c",
-          "comentarios": 284,
-          "vistas": 75198
+          "titulo": "¿Larreta se junta con Cristina Kirchner? | Ensalada Rusa",
+          "canal": "Ensalada Rusa",
+          "url": "https://www.youtube.com/watch?v=6LV9GXCHXJs",
+          "comentarios": 191,
+          "vistas": 60951
         },
         {
-          "titulo": "¡SE PUDRIÓ TODO EN VIVO! Larreta cruzó al aire a Cristina Pérez: \"Estás mintiendo\"",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=NddE6o_CaW0",
-          "comentarios": 224,
-          "vistas": 94684
+          "titulo": "MÁXIMO KIRCHNER HIZO UN PAPELÓN EN EL CONGRESO POR CFK: \"SERÁ CANDIDATA SI ROMPEMOS LA PROSCRIPCIÓN\"",
+          "canal": "Agarrá La Pala",
+          "url": "https://www.youtube.com/watch?v=EPette5iu40",
+          "comentarios": 189,
+          "vistas": 22573
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "UgwXuKhBUfO6VYdxBS94AaABAg",
-            "texto": "Vamos Cristina te amamos",
-            "likes": 14
+            "id": "Ugx1IDXIbuAFl8JAvA14AaABAg",
+            "texto": "Tal cual Cristina!!!",
+            "likes": 7
           },
           {
-            "id": "Ugy_tWslzrvU3_bjhk14AaABAg",
-            "texto": "Gracias a la MAK por este encuentro y por traer a un invitado de lujo. Se extraña SEH. Fue una voz importante durante muchos años. Respecto de la consigna \"Cristina Libre es el mayor dilema de la Argentina actual\", debo decir que el kirchnerismo estaba en la misma disyuntiva ante",
+            "id": "Ugw7N7sXTh6r6WhFNzh4AaABAg",
+            "texto": "Hola buenas tardes bendiciones querida Cristina yo te voto mil veces aguante mi jefa chistina libre presidenta 🙌🙏❤️❤️❤️❤️❤️❤️❤️✌️✌️✌️✌️✌️✌️✌️",
+            "likes": 6
+          },
+          {
+            "id": "UgycEgjgEdDlwXxo_mt4AaABAg",
+            "texto": "Si Cristina!!! ❤",
             "likes": 5
-          },
-          {
-            "id": "UgydY52hsRfeO5la1oh4AaABAg",
-            "texto": "Cristina única e irrepetible. La amo ❤❤❤❤❤❤Dios te cuide y bendiga . Bella mujer rezo por ti y los necesitados  todos los días.",
-            "likes": 2
           }
         ],
         "negativos": [
           {
-            "id": "Ugzz8OYuSFLAOTEdJAx4AaABAg",
-            "texto": "Insoportable Cristina Pérez!!!!!",
-            "likes": 118
+            "id": "UgxrX1_k-laWG-GhtOZ4AaABAg",
+            "texto": "EL KIRCHNERISMO ES UNA ORGANIZACIÓN CRIMINAL FIN",
+            "likes": 29
           },
           {
-            "id": "UgwOYhIKcGtrVwjOyTl4AaABAg",
-            "texto": "Cristina se devaluó como profesional. La información q transmite esta totalmente sesgada para beneficiar el relato oficialista.",
-            "likes": 44
+            "id": "Ugw0z9GCeQBBbtFlOCh4AaABAg",
+            "texto": "Si seguro ..todos hablan de lo tan DELICUENTE y CORRUPTA que fué Cristina Kirchner....si tiene razón ..tenemos miedo de que la Justicia argentina ..se de vuelta algún día..y como si nada.. la dejen libre..!!",
+            "likes": 19
           },
           {
-            "id": "UgyDE97qNNmkXJY_eVh4AaABAg",
-            "texto": "Quiero votar a Cristina y no me dejaron hdep",
-            "likes": 24
+            "id": "Ugw054u2vXXms_M-9pN4AaABAg",
+            "texto": "#CristinaInocente \n#CristinaLibre \n#MafiaJudicial \n#ComodoroPRO \n#SupremaCorteCorrupta \n#RosenkrantzCorrupto \n#LorenzettiCorrupto \n#RosattiCorrupto \n\n#FeinmanCorrupto \n#FeinmanMitomano \n#PeriodistaEnsobrado \n#PeriodistaCorrupto",
+            "likes": 12
           }
         ]
       },
       "revisables": [
         {
-          "id": "Ugzz8OYuSFLAOTEdJAx4AaABAg",
-          "texto": "Insoportable Cristina Pérez!!!!!",
-          "likes": 118,
+          "id": "UgxrX1_k-laWG-GhtOZ4AaABAg",
+          "texto": "EL KIRCHNERISMO ES UNA ORGANIZACIÓN CRIMINAL FIN",
+          "likes": 29,
           "s": "NEG"
         },
         {
-          "id": "UgwOYhIKcGtrVwjOyTl4AaABAg",
-          "texto": "Cristina se devaluó como profesional. La información q transmite esta totalmente sesgada para beneficiar el relato oficialista.",
-          "likes": 44,
+          "id": "Ugw0z9GCeQBBbtFlOCh4AaABAg",
+          "texto": "Si seguro ..todos hablan de lo tan DELICUENTE y CORRUPTA que fué Cristina Kirchner....si tiene razón ..tenemos miedo de que la Justicia argentina ..se de vuelta algún día..y como si nada.. la dejen libre..!!",
+          "likes": 19,
           "s": "NEG"
         },
         {
-          "id": "UgyDE97qNNmkXJY_eVh4AaABAg",
-          "texto": "Quiero votar a Cristina y no me dejaron hdep",
-          "likes": 24,
+          "id": "Ugw054u2vXXms_M-9pN4AaABAg",
+          "texto": "#CristinaInocente \n#CristinaLibre \n#MafiaJudicial \n#ComodoroPRO \n#SupremaCorteCorrupta \n#RosenkrantzCorrupto \n#LorenzettiCorrupto \n#RosattiCorrupto \n\n#FeinmanCorrupto \n#FeinmanMitomano \n#PeriodistaEnsobrado \n#PeriodistaCorrupto",
+          "likes": 12,
           "s": "NEG"
         },
         {
-          "id": "Ugw-CNdvLMI3LRHxCaR4AaABAg",
-          "texto": "Quiero votar a Cristina",
-          "likes": 21,
+          "id": "UgzPCFbgtdCGhKE3-X54AaABAg",
+          "texto": "Argentina te necesita Cristina ❤",
+          "likes": 12,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyZndDDEqfZgkDFbqJ4AaABAg",
+          "texto": "Cristina si otro no ✌️✌️✌️✌️💪💪💪",
+          "likes": 10,
           "s": "NEU"
         },
         {
-          "id": "Ugy7glV0NAoOjIYfe-x4AaABAg",
-          "texto": "Quiero a Cristina de candidata a presidenta. No me pueden negar la posibilidad de elegir cuando sabemos que está presa injustamente.",
-          "likes": 21,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwNrJZSiGwlglk29Q94AaABAg",
-          "texto": "Cristina presidente 2027",
-          "likes": 20,
-          "s": "NEU"
-        },
-        {
-          "id": "UgwXuKhBUfO6VYdxBS94AaABAg",
-          "texto": "Vamos Cristina te amamos",
-          "likes": 14,
-          "s": "POS"
-        },
-        {
-          "id": "UgyUh8QtfvNwdNAIyx14AaABAg",
-          "texto": "Cristina Pérez una soberbia lo quiere pasar por encima de una mentirosa Cristina Pérez.",
+          "id": "UgwQ-xI13IzYtxu0DyJ4AaABAg",
+          "texto": "Si ya de por sí no volvían mas, con ficha limpia se despedazó el pero-kirchnerismo al igual y de la misma manera que desapareció el radicalismo",
           "likes": 8,
           "s": "NEG"
         },
         {
-          "id": "UgwW2z9qVmXbwW-60d94AaABAg",
-          "texto": "Cristina Pérez des-informando COMO SIEMPRE",
+          "id": "Ugx1IDXIbuAFl8JAvA14AaABAg",
+          "texto": "Tal cual Cristina!!!",
+          "likes": 7,
+          "s": "POS"
+        },
+        {
+          "id": "UgwvAcTEQpegLV9cWy54AaABAg",
+          "texto": "Yo voto Cristina Presidenta",
+          "likes": 7,
+          "s": "NEU"
+        },
+        {
+          "id": "UgySY8-HUprRo466h5J4AaABAg",
+          "texto": "Feiman es parte importante de la operación contra Cristina y familia. Jamás ví ese nivel de persecución jamás. Operación tipo hitleriana",
           "likes": 6,
           "s": "NEG"
         },
         {
-          "id": "Ugy_tWslzrvU3_bjhk14AaABAg",
-          "texto": "Gracias a la MAK por este encuentro y por traer a un invitado de lujo. Se extraña SEH. Fue una voz importante durante muchos años. Respecto de la consigna \"Cristina Libre es el mayor dilema de la Argentina actual\", debo decir que el kirchnerismo estaba en la misma disyuntiva antes de junio de 2025. Cambió la capacidad de Cristina para incidir en el debate, del mismo modo que cambió con el intento ",
+          "id": "UgxvPswFLGV-D-7FiVh4AaABAg",
+          "texto": "Hola si yo quiero que Cristina Fernández Kirchner salga en libertad lo que yo entendí que lo políticos que no lo quieren lo ensuciaron a ellas para quede presa",
+          "likes": 6,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugw7N7sXTh6r6WhFNzh4AaABAg",
+          "texto": "Hola buenas tardes bendiciones querida Cristina yo te voto mil veces aguante mi jefa chistina libre presidenta 🙌🙏❤️❤️❤️❤️❤️❤️❤️✌️✌️✌️✌️✌️✌️✌️",
+          "likes": 6,
+          "s": "POS"
+        },
+        {
+          "id": "UgzZCdYyXKsDN0H-V_V4AaABAg",
+          "texto": "Le pido a Dios que dejen libre a CRISTINA... el pueblo 🇦🇷 la necesita todos... estamos en la manos de un gobierno anticristo",
+          "likes": 5,
+          "s": "NEG"
+        },
+        {
+          "id": "UgycEgjgEdDlwXxo_mt4AaABAg",
+          "texto": "Si Cristina!!! ❤",
           "likes": 5,
           "s": "POS"
         },
         {
-          "id": "UgyBTxUO-DzjEyYT3VZ4AaABAg",
-          "texto": "DAN VERGÜENZA Y CRISTINA NO SE BANCA QUE LE NIEGUEN LO QUE ELLA FANTASEA",
+          "id": "UgwhVzD4k_siszExsqh4AaABAg",
+          "texto": "Mama está PRESAsáquenle la  TOBILLERA  y pónganle  un C O LL A R, y si tanto pide eliminen las dos y a una CÁRCEL COMÚN como todo delincuente, ahí tendrá su seguridad propia de sus seguidores y VOTANTES,¿para qué hay que PAGAR  y utilizar  a guardias \"especiales como custodia\" si paso a ser una DELINCUENTE/DELINCUENTE; si tan EXITOSA dijo ser ¿por qué NO se defiende ella misma  o solo con eso se c",
           "likes": 4,
           "s": "NEG"
         },
         {
-          "id": "Ugzb2f8B6RkCAwgfplZ4AaABAg",
-          "texto": "YPF gracias al kirchnerismo!",
-          "likes": 4,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugza-NF12rgf3fjd7Y54AaABAg",
-          "texto": "y no se equivoca es la naturaleza del kirchnerismo, sino pregúntenle a peron.\nle robaron todo y luego prostituyeron su partido hasta que no quedo nada mas que el nombre",
+          "id": "UgyTseL09Op7rbihvcF4AaABAg",
+          "texto": "Pregúntale la subdivisión de bienes con la mujer en el divorcio que mandó los bienes a terceros antes de iniciar el divorcio y la dejó en la calle ese es el dirigente político que quieren pegar a Cristina",
           "likes": 3,
           "s": "NEG"
-        },
-        {
-          "id": "UgyIb2ZWnqKsSGpOF3l4AaABAg",
-          "texto": "Tan contradictorio como siempre Tognetti....la querés y la críticas al mismo tiempo a Cristina.",
-          "likes": 3,
-          "s": "NEG"
-        },
-        {
-          "id": "UgydY52hsRfeO5la1oh4AaABAg",
-          "texto": "Cristina única e irrepetible. La amo ❤❤❤❤❤❤Dios te cuide y bendiga . Bella mujer rezo por ti y los necesitados  todos los días.",
-          "likes": 2,
-          "s": "POS"
         }
       ],
       "emociones": {
-        "alegria": 7,
-        "tristeza": 0,
-        "enojo": 17,
+        "alegria": 6,
+        "tristeza": 1,
+        "enojo": 15,
         "sorpresa": 0,
         "asco": 1,
-        "miedo": 0,
-        "sin_emocion_clara": 21
+        "miedo": 1,
+        "sin_emocion_clara": 18
       },
-      "agresivos": 3,
+      "agresivos": 1,
       "ponderado_likes": {
         "POS": 32,
-        "NEG": 265,
-        "NEU": 60
+        "NEG": 135,
+        "NEU": 29
       },
       "alcance": {
         "videos": 40,
-        "vistas": 839818,
-        "likes_videos": 20886
+        "vistas": 540856,
+        "likes_videos": 14761
       },
       "polemica": {
-        "respuestas": 16,
-        "promedio": 0.35,
+        "respuestas": 12,
+        "promedio": 0.29,
         "mas_discutido": {
-          "texto": "Quiero a Cristina de candidata a presidenta. No me pueden negar la posibilidad de elegir cuando sabemos que está presa injustamente.",
-          "respuestas": 7
+          "texto": "Me juntaría con CFK >> No me juntaría con delincuentes >> Ergo CFK no es delincuente. Entonces, ¿por qué está presa?",
+          "respuestas": 4
         }
       },
       "titulos": {
         "POS": 0,
-        "NEG": 15,
-        "NEU": 19
+        "NEG": 16,
+        "NEU": 17
       },
       "temas": [
         [
-          "perez",
-          6
-        ],
-        [
-          "quiero",
-          4
-        ],
-        [
           "kirchnerismo",
-          4
+          5
         ],
         [
-          "votar",
-          3
-        ],
-        [
-          "presidente",
-          3
-        ],
-        [
-          "termino",
-          3
-        ],
-        [
-          "santilli",
-          3
-        ],
-        [
-          "nestor",
-          3
-        ],
-        [
-          "alberto",
-          3
-        ],
-        [
-          "dejaron",
-          2
+          "juntaria",
+          5
         ],
         [
           "presa",
-          2
+          4
         ],
         [
-          "candidata",
+          "tipo",
+          4
+        ],
+        [
+          "delincuente",
+          4
+        ],
+        [
+          "libre",
+          3
+        ],
+        [
+          "dios",
+          3
+        ],
+        [
+          "delincuentes",
+          3
+        ],
+        [
+          "gobierno",
+          3
+        ],
+        [
+          "pueblo",
+          3
+        ],
+        [
+          "voto",
+          3
+        ],
+        [
+          "justicia",
           2
         ]
       ]
     },
     "Máximo Kirchner": {
       "videos": 40,
-      "comentarios": 3,
+      "comentarios": 7,
       "pocos_datos": true,
       "canales": {
-        "Mate con Mote": 1,
+        "NICO ZAPATA": 2,
+        "A24com": 1,
         "Revolución Popular Noticias": 1,
-        "Emanuel Rodríguez": 1
+        "Las Fuerzas del Pueblo": 1,
+        "Agarrá La Pala": 1,
+        "Agarra la Pala América": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
-        "canal_extranjero": 1,
+        "canal_extranjero": 2,
         "canal_oficial": 1
       },
       "comentarios_descartados": {
-        "ya_contado": 18,
-        "menciona_otros": 3,
+        "ya_contado": 2,
+        "menciona_otros": 5,
         "mismo_autor": 0,
         "texto_repetido": 0,
-        "cuenta_nueva": 0,
+        "cuenta_nueva": 1,
         "tope_canal": 0,
         "ironia": 1
       },
       "videos_destacados": [
         {
-          "titulo": "Riesgo kuka Máximo Kirchner “Vamos a armar todo el quilombo que haya que armar”",
-          "canal": "Mate con Mote",
-          "url": "https://www.youtube.com/watch?v=C1g9EvvlY00",
-          "comentarios": 630,
-          "vistas": 143749
+          "titulo": "MAYANS cruzó a SANTILLI en plena exposición en el senado",
+          "canal": "CASA 13",
+          "url": "https://www.youtube.com/watch?v=9O861K0zqU0",
+          "comentarios": 1179,
+          "vistas": 276616
         },
         {
           "titulo": "💥 EXPLOTÓ MANU JOVE Y LES TAPÓ LA JETA A TODOS: \"ESTAMOS FINGIENDO DEMENCIA CON ESTE GOBIERNO\"",
           "canal": "Revolución Popular Noticias",
           "url": "https://www.youtube.com/watch?v=_TA7IVT1jwA",
-          "comentarios": 194,
-          "vistas": 39693
+          "comentarios": 230,
+          "vistas": 47915
         },
         {
-          "titulo": "¡SIN PIEDAD! GUADA VAZQUEZ EXPUSO EL PLAN DE MÁXIMO KIRCHNER",
-          "canal": "Noti Ya24",
-          "url": "https://www.youtube.com/watch?v=ZLhresZ0Gvw",
-          "comentarios": 157,
-          "vistas": 57957
+          "titulo": "Lo Que Dijo Feinmann De Máximo Kirchner No Tiene Precio",
+          "canal": "NICO ZAPATA",
+          "url": "https://www.youtube.com/watch?v=3p7iTX3oZYQ",
+          "comentarios": 229,
+          "vistas": 33008
         }
       ],
       "ejemplos": {
-        "positivos": [],
+        "positivos": [
+          {
+            "id": "Ugz1p-6FhUEimZPL_IJ4AaABAg",
+            "texto": "Aguante maximo kirchner.",
+            "likes": 0
+          }
+        ],
         "negativos": [
           {
-            "id": "UgzOPCBc6R02lzLB2pp4AaABAg",
-            "texto": "Acusar de kirchnerista tarde o temprano va a servir para entender que estabamos mucho mejor que con el resto de los gobiernos que vinieron después.",
-            "likes": 2
+            "id": "UgwQ-xI13IzYtxu0DyJ4AaABAg",
+            "texto": "Si ya de por sí no volvían mas, con ficha limpia se despedazó el pero-kirchnerismo al igual y de la misma manera que desapareció el radicalismo",
+            "likes": 8
           },
           {
-            "id": "UgzcnA2xiYg1KG1fkkd4AaABAg",
-            "texto": "Y pensar que muchos todavía le van a dar el voto a los peronistas y Kirchneristas a cambio de miseria  pobreza etc",
-            "likes": 0
+            "id": "UgyVQtKxDjy4ZJzN9sR4AaABAg",
+            "texto": "Solos los Kirchner pagaron Deuda externa del FMI. \nTODOS LOS DEMAS NOS ARRUINARON.",
+            "likes": 6
           },
           {
-            "id": "Ugyvoszeekuyk_PKVDp4AaABAg",
-            "texto": "Tenes razon en algunas cosas. De verdad queres peronismo otra vez?. Yo no quiero accesibilidad al consumo y que los políticos se hagan millonarios como lo vienen haciendo hasta ahora. No quieras convencerme que con el kirchnerismo estabamos bien, es cierto se consumia mas, pero l",
-            "likes": 0
+            "id": "UgyhfeBn7jcjw6mun114AaABAg",
+            "texto": "Hay que ser ignorante para tomar en cuenta lo que opina \"bolsa de pus Feiman\"....  No soy Kirchner... Pero este patan es un factor por el cual hay tanto burro político en la Argentina.",
+            "likes": 1
           }
         ]
       },
       "revisables": [
         {
-          "id": "UgzOPCBc6R02lzLB2pp4AaABAg",
-          "texto": "Acusar de kirchnerista tarde o temprano va a servir para entender que estabamos mucho mejor que con el resto de los gobiernos que vinieron después.",
-          "likes": 2,
+          "id": "UgwwC4sm6c4etwfQY1x4AaABAg",
+          "texto": "Máximo Kirchner hablando de no mentirle a la gente😂😂😂",
+          "likes": 17,
+          "s": "NEU"
+        },
+        {
+          "id": "UgwQ-xI13IzYtxu0DyJ4AaABAg",
+          "texto": "Si ya de por sí no volvían mas, con ficha limpia se despedazó el pero-kirchnerismo al igual y de la misma manera que desapareció el radicalismo",
+          "likes": 8,
           "s": "NEG"
         },
         {
-          "id": "UgzcnA2xiYg1KG1fkkd4AaABAg",
-          "texto": "Y pensar que muchos todavía le van a dar el voto a los peronistas y Kirchneristas a cambio de miseria  pobreza etc",
-          "likes": 0,
+          "id": "UgyVQtKxDjy4ZJzN9sR4AaABAg",
+          "texto": "Solos los Kirchner pagaron Deuda externa del FMI. \nTODOS LOS DEMAS NOS ARRUINARON.",
+          "likes": 6,
           "s": "NEG"
         },
         {
-          "id": "Ugyvoszeekuyk_PKVDp4AaABAg",
-          "texto": "Tenes razon en algunas cosas. De verdad queres peronismo otra vez?. Yo no quiero accesibilidad al consumo y que los políticos se hagan millonarios como lo vienen haciendo hasta ahora. No quieras convencerme que con el kirchnerismo estabamos bien, es cierto se consumia mas, pero la inflación por las nubes, ñoquis por todos lados, etc. etc. etc.Peronismo sin socialismo sería la idea.",
-          "likes": 0,
+          "id": "UgyhfeBn7jcjw6mun114AaABAg",
+          "texto": "Hay que ser ignorante para tomar en cuenta lo que opina \"bolsa de pus Feiman\"....  No soy Kirchner... Pero este patan es un factor por el cual hay tanto burro político en la Argentina.",
+          "likes": 1,
           "s": "NEG"
+        },
+        {
+          "id": "UgySh-c0xtJwc-xtnPh4AaABAg",
+          "texto": "Este gobierno regalo el oro a Inglaterra y ustedes hablando de máximo kirchner. Dan pena, se nota mucho ya...",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxY4c5i8cWVvpXhZuZ4AaABAg",
+          "texto": "Ni siquiera la guerra en Medio Oriente dejó todo tan destruido como el kirchnerismo dejó la provincia de Buenos Aires.\nEl próximo año, aparte de la Reelección ganamos la Provincia de Buenos Aires.\nSaludos y bendiciones ❤❤❤❤❤",
+          "likes": 1,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugz1p-6FhUEimZPL_IJ4AaABAg",
+          "texto": "Aguante maximo kirchner.",
+          "likes": 0,
+          "s": "POS"
         }
       ],
       "emociones": {
-        "alegria": 0,
-        "tristeza": 0,
+        "alegria": 1,
+        "tristeza": 2,
         "enojo": 2,
         "sorpresa": 0,
         "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 1
+        "sin_emocion_clara": 2
       },
       "agresivos": 0,
       "ponderado_likes": {
-        "POS": 0,
-        "NEG": 5,
-        "NEU": 0
+        "POS": 1,
+        "NEG": 20,
+        "NEU": 20
       },
       "alcance": {
         "videos": 40,
-        "vistas": 361305,
-        "likes_videos": 12315
+        "vistas": 788903,
+        "likes_videos": 25149
       },
       "polemica": {
-        "respuestas": 1,
-        "promedio": 0.33,
+        "respuestas": 10,
+        "promedio": 1.43,
         "mas_discutido": {
-          "texto": "Tenes razon en algunas cosas. De verdad queres peronismo otra vez?. Yo no quiero accesibilidad al consumo y que los políticos se hagan millonarios como lo vienen haciendo hasta ahora. No quieras convencerme que con el ki",
-          "respuestas": 1
+          "texto": "Solos los Kirchner pagaron Deuda externa del FMI. \nTODOS LOS DEMAS NOS ARRUINARON.",
+          "respuestas": 6
         }
       },
       "titulos": {
         "POS": 1,
-        "NEG": 8,
-        "NEU": 17
+        "NEG": 11,
+        "NEU": 6
       },
       "temas": [
         [
-          "estabamos",
+          "hablando",
           2
         ],
         [
-          "miseria",
+          "kirchnerismo",
+          2
+        ],
+        [
+          "solos",
           1
         ],
         [
-          "voto",
+          "deuda",
           1
         ],
         [
-          "todavia",
+          "pagaron",
           1
         ],
         [
-          "peronistas",
+          "demas",
           1
         ],
         [
-          "kirchneristas",
+          "arruinaron",
           1
         ],
         [
-          "cambio",
+          "externa",
           1
         ],
         [
-          "pensar",
+          "cuenta",
           1
         ],
         [
-          "pobreza",
+          "politico",
           1
         ],
         [
-          "servir",
+          "feiman",
           1
         ],
         [
-          "entender",
-          1
-        ],
-        [
-          "tarde",
+          "tomar",
           1
         ]
       ]
     },
     "Villarruel": {
       "videos": 40,
-      "comentarios": 7,
+      "comentarios": 10,
       "pocos_datos": true,
       "canales": {
-        "Revolución Popular Noticias": 2,
-        "Agarrá La Pala": 1,
-        "Partido Obrero": 1,
-        "A24com": 1,
-        "LA NACION": 1,
-        "El Presto": 1
-      },
-      "videos_descartados": {
-        "ya_analizado": 0,
-        "canal_extranjero": 1,
-        "canal_oficial": 0
-      },
-      "comentarios_descartados": {
-        "ya_contado": 18,
-        "menciona_otros": 11,
-        "mismo_autor": 0,
-        "texto_repetido": 0,
-        "cuenta_nueva": 0,
-        "tope_canal": 0,
-        "ironia": 6
-      },
-      "videos_destacados": [
-        {
-          "titulo": "LA GUERRA POR EL PODER: ¿POR QUÉ LA ODIAN A VILLARRUEL? ¿ROMPE BULLRICH? | El Presto Editorial",
-          "canal": "El Presto",
-          "url": "https://www.youtube.com/watch?v=mu75x1Kojoo",
-          "comentarios": 337,
-          "vistas": 50348
-        },
-        {
-          "titulo": "¡¡¡ESTO ES TERRIBLE!!! PARECE FICCIÓN, PERO NO LO ES...",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=qfqJlusQv60",
-          "comentarios": 145,
-          "vistas": 77657
-        },
-        {
-          "titulo": "⛈️ MAYANS PRONOSTICÓ TORMENTAS Y DEJÓ A SANTILLI SIN PARAGUAS: \"USTED FUE VICTIMA DE MACRI\"",
-          "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=0w9C1V9keio",
-          "comentarios": 133,
-          "vistas": 39592
-        }
-      ],
-      "ejemplos": {
-        "positivos": [
-          {
-            "id": "UgzOioi16kyT9MnR-QR4AaABAg",
-            "texto": "La señora Vicepresidente Victoria Villarruel tiene la oportunidad única de salir a rebocar este \"homenaje\" y brillar actuando con honor en su cargo.🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷💪",
-            "likes": 3
-          }
-        ],
-        "negativos": [
-          {
-            "id": "UgwF_br3QxWMIheYO0N4AaABAg",
-            "texto": "BULRRICH..SANTILLI..VILLARRUEL...TODO BASURAS ,RAYANDO LO ESCREMENTOS!!",
-            "likes": 22
-          },
-          {
-            "id": "Ugz4gIy_364de6bbI9l4AaABAg",
-            "texto": "Villarruel tiene que pensar que ahora está en la política,pero cuando se vaya, va tener que trabajar de lo que es:\"abogada\"y no creo que con el perfil que esta creando alguien la pueda contratar...",
-            "likes": 13
-          },
-          {
-            "id": "UgzwTESRhb8vCS76Lpx4AaABAg",
-            "texto": "Solano, deja de mentir, a Villarruel no le da la edad para haberse relacionado con Videla. Das vergüenza porque querés desviar atención. Si sos peronista, sos parte del problema.",
-            "likes": 0
-          }
-        ]
-      },
-      "revisables": [
-        {
-          "id": "UgwF_br3QxWMIheYO0N4AaABAg",
-          "texto": "BULRRICH..SANTILLI..VILLARRUEL...TODO BASURAS ,RAYANDO LO ESCREMENTOS!!",
-          "likes": 22,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugz4gIy_364de6bbI9l4AaABAg",
-          "texto": "Villarruel tiene que pensar que ahora está en la política,pero cuando se vaya, va tener que trabajar de lo que es:\"abogada\"y no creo que con el perfil que esta creando alguien la pueda contratar...",
-          "likes": 13,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwiirV1P7E4y_xJt7l4AaABAg",
-          "texto": "No entendí nada. Lo ideal es que Villaruel hubiera dejado el cartel muñeco lo que sea del reclamo de los trabajadores del htal Garrahan.",
-          "likes": 10,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzgSL7gabUAN2_Dx-J4AaABAg",
-          "texto": "Villarruel presidente",
-          "likes": 5,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzOioi16kyT9MnR-QR4AaABAg",
-          "texto": "La señora Vicepresidente Victoria Villarruel tiene la oportunidad única de salir a rebocar este \"homenaje\" y brillar actuando con honor en su cargo.🇦🇷🇦🇷🇦🇷🇦🇷🇦🇷💪",
-          "likes": 3,
-          "s": "POS"
-        },
-        {
-          "id": "UgzwTESRhb8vCS76Lpx4AaABAg",
-          "texto": "Solano, deja de mentir, a Villarruel no le da la edad para haberse relacionado con Videla. Das vergüenza porque querés desviar atención. Si sos peronista, sos parte del problema.",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwTPFmh8d1RLZa4GuB4AaABAg",
-          "texto": "Aqui esta el 0,2% de villarruelistas",
-          "likes": 0,
-          "s": "NEU"
-        }
-      ],
-      "emociones": {
-        "alegria": 0,
-        "tristeza": 0,
-        "enojo": 2,
-        "sorpresa": 0,
-        "asco": 0,
-        "miedo": 0,
-        "sin_emocion_clara": 5
-      },
-      "agresivos": 0,
-      "ponderado_likes": {
-        "POS": 4,
-        "NEG": 38,
-        "NEU": 18
-      },
-      "alcance": {
-        "videos": 40,
-        "vistas": 656227,
-        "likes_videos": 13434
-      },
-      "polemica": {
-        "respuestas": 5,
-        "promedio": 0.71,
-        "mas_discutido": {
-          "texto": "Solano, deja de mentir, a Villarruel no le da la edad para haberse relacionado con Videla. Das vergüenza porque querés desviar atención. Si sos peronista, sos parte del problema.",
-          "respuestas": 2
-        }
-      },
-      "titulos": {
-        "POS": 1,
-        "NEG": 13,
-        "NEU": 4
-      },
-      "temas": [
-        [
-          "rayando",
-          1
-        ],
-        [
-          "santilli",
-          1
-        ],
-        [
-          "bulrrich",
-          1
-        ],
-        [
-          "basuras",
-          1
-        ],
-        [
-          "escrementos",
-          1
-        ],
-        [
-          "reclamo",
-          1
-        ],
-        [
-          "ideal",
-          1
-        ],
-        [
-          "muneco",
-          1
-        ],
-        [
-          "hubiera",
-          1
-        ],
-        [
-          "cartel",
-          1
-        ],
-        [
-          "trabajadores",
-          1
-        ],
-        [
-          "dejado",
-          1
-        ]
-      ]
-    },
-    "Grabois": {
-      "videos": 40,
-      "comentarios": 14,
-      "pocos_datos": true,
-      "canales": {
-        "Agarrá La Pala": 9,
-        "Revolución Popular Noticias": 3,
-        "Las Fuerzas de La Pala": 2
+        "JESUSCABRERA2528": 8,
+        "Fran_verv": 1,
+        "Radio10": 1
       },
       "videos_descartados": {
         "ya_analizado": 0,
         "canal_extranjero": 0,
-        "canal_oficial": 4
-      },
-      "comentarios_descartados": {
-        "ya_contado": 30,
-        "menciona_otros": 8,
-        "mismo_autor": 1,
-        "texto_repetido": 1,
-        "cuenta_nueva": 1,
-        "tope_canal": 0,
-        "ironia": 13
-      },
-      "videos_destacados": [
-        {
-          "titulo": "El Día de la Militancia, Kirchneristas Anti Malvinas y ¿Riesgo Kuka? | Resumen Devaluado",
-          "canal": "Los Herederos de Alberdi",
-          "url": "https://www.youtube.com/watch?v=hXOdp7RUUIE",
-          "comentarios": 471,
-          "vistas": 216473
-        },
-        {
-          "titulo": "GRABOIS HIZO UN TERRIBLE PAPELÓN EN EL CONGRESO #AGARRALAPALA #MILEI #KIRCHNERISMO",
-          "canal": "Las Fuerzas de La Pala",
-          "url": "https://www.youtube.com/watch?v=F6JOJp36zww",
-          "comentarios": 151,
-          "vistas": 12080
-        },
-        {
-          "titulo": "GRABOIS DESCENDIÓ A LA LOCURA A LOS GRITOS EN EL CONGRESO HACIENDO UN PAPELÓN: \"MILEI M... GENTE\"",
-          "canal": "Agarrá La Pala",
-          "url": "https://www.youtube.com/watch?v=N05y1_eB8ZA",
-          "comentarios": 119,
-          "vistas": 10400
-        }
-      ],
-      "ejemplos": {
-        "positivos": [
-          {
-            "id": "UgzjE06oKjjAkGg90f94AaABAg",
-            "texto": "Bravo grabois",
-            "likes": 1
-          }
-        ],
-        "negativos": [
-          {
-            "id": "Ugz37T1UkdkFFfdYu494AaABAg",
-            "texto": "Grabois deja de tomar merca!!!",
-            "likes": 25
-          },
-          {
-            "id": "UgymlSga76Ro-S2RHJ54AaABAg",
-            "texto": "grabois tendría que estar preso",
-            "likes": 17
-          },
-          {
-            "id": "UgyHj682NYf0vK-pGWV4AaABAg",
-            "texto": "Como decayó el congreso con este tipo de payasos como Grabois",
-            "likes": 6
-          }
-        ]
-      },
-      "revisables": [
-        {
-          "id": "UgwflyDZcDqVni6oJS94AaABAg",
-          "texto": "Busquen en cualquier chat GPT, GEMINI, cualquiera, busquen ONG argentinas que reciben financiamiento británico....y se van a sorprender de la guita que recibe la izquierda, Grabois, y tantas agrupaciónes de izquierda",
-          "likes": 32,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugz37T1UkdkFFfdYu494AaABAg",
-          "texto": "Grabois deja de tomar merca!!!",
-          "likes": 25,
-          "s": "NEG"
-        },
-        {
-          "id": "UgymlSga76Ro-S2RHJ54AaABAg",
-          "texto": "grabois tendría que estar preso",
-          "likes": 17,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugzks93hhrDBbUb0bR94AaABAg",
-          "texto": "Y todos los Grabois d la vida!!!",
-          "likes": 17,
-          "s": "NEU"
-        },
-        {
-          "id": "UgyHj682NYf0vK-pGWV4AaABAg",
-          "texto": "Como decayó el congreso con este tipo de payasos como Grabois",
-          "likes": 6,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugx_WbF6e-t4Nl7UhHp4AaABAg",
-          "texto": "Grabois , preso ya",
-          "likes": 6,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwsP4YFquEjkz48NWR4AaABAg",
-          "texto": "HAY GENTE QUE SIGUE A INVECIL DE GRABOIS😢😢😢",
-          "likes": 4,
-          "s": "NEG"
-        },
-        {
-          "id": "UgylZkNfHpEJjwaagcR4AaABAg",
-          "texto": "ES UN TROZO DE MATERIA FECAL EN DESCOMPISICION ESTE GRABOIS",
-          "likes": 3,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzjE06oKjjAkGg90f94AaABAg",
-          "texto": "Bravo grabois",
-          "likes": 1,
-          "s": "POS"
-        },
-        {
-          "id": "UgyYPjrmQRPAC7d5kBp4AaABAg",
-          "texto": "Grabois al poder",
-          "likes": 1,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugx1PLBhqlAQYVrfOYZ4AaABAg",
-          "texto": "Este Grabois es la definicón viviente de un boludo total.",
-          "likes": 1,
-          "s": "NEG"
-        },
-        {
-          "id": "UgxUl4DKxH0_pbzBSv94AaABAg",
-          "texto": "Grabois siendo Grabois",
-          "likes": 1,
-          "s": "NEU"
-        },
-        {
-          "id": "UgxGFrtd4jciSz8xkKF4AaABAg",
-          "texto": "Grande grabois se tenia que decir y se dijo libertarios corruptos ladrones 😡",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwWf2vUdEibF8t775x4AaABAg",
-          "texto": "Juicio político a Grabois , por calumnias hw injurias , por el robo de el oro y la plata!!!!\nPRESOOOOOO!!",
-          "likes": 0,
-          "s": "NEG"
-        }
-      ],
-      "emociones": {
-        "alegria": 2,
-        "tristeza": 1,
-        "enojo": 3,
-        "sorpresa": 0,
-        "asco": 2,
-        "miedo": 0,
-        "sin_emocion_clara": 6
-      },
-      "agresivos": 0,
-      "ponderado_likes": {
-        "POS": 2,
-        "NEG": 71,
-        "NEU": 55
-      },
-      "alcance": {
-        "videos": 40,
-        "vistas": 585387,
-        "likes_videos": 19184
-      },
-      "polemica": {
-        "respuestas": 2,
-        "promedio": 0.14,
-        "mas_discutido": {
-          "texto": "Busquen en cualquier chat GPT, GEMINI, cualquiera, busquen ONG argentinas que reciben financiamiento británico....y se van a sorprender de la guita que recibe la izquierda, Grabois, y tantas agrupaciónes de izquierda",
-          "respuestas": 1
-        }
-      },
-      "titulos": {
-        "POS": 0,
-        "NEG": 18,
-        "NEU": 9
-      },
-      "temas": [
-        [
-          "preso",
-          2
-        ],
-        [
-          "bravo",
-          1
-        ],
-        [
-          "poder",
-          1
-        ],
-        [
-          "libertarios",
-          1
-        ],
-        [
-          "ladrones",
-          1
-        ],
-        [
-          "corruptos",
-          1
-        ],
-        [
-          "grande",
-          1
-        ],
-        [
-          "deja",
-          1
-        ],
-        [
-          "merca",
-          1
-        ],
-        [
-          "tomar",
-          1
-        ],
-        [
-          "calumnias",
-          1
-        ],
-        [
-          "politico",
-          1
-        ]
-      ]
-    },
-    "Bregman": {
-      "videos": 40,
-      "comentarios": 8,
-      "pocos_datos": true,
-      "canales": {
-        "PTS : Partido de los Trabajadores Socialistas": 4,
-        "CASA 13": 2,
-        "BLENDER": 1,
-        "ls clipping": 1
-      },
-      "videos_descartados": {
-        "ya_analizado": 0,
-        "canal_extranjero": 2,
         "canal_oficial": 0
       },
       "comentarios_descartados": {
-        "ya_contado": 27,
-        "menciona_otros": 8,
-        "mismo_autor": 2,
-        "texto_repetido": 3,
+        "ya_contado": 6,
+        "menciona_otros": 2,
+        "mismo_autor": 0,
+        "texto_repetido": 0,
         "cuenta_nueva": 0,
         "tope_canal": 0,
-        "ironia": 3
+        "ironia": 2
       },
       "videos_destacados": [
         {
-          "titulo": "Fuerte debate por el homenaje a Mario Santucho en la UBA: “Es una provocación”",
-          "canal": "Infobae",
-          "url": "https://www.youtube.com/watch?v=czTOoENmpWY",
-          "comentarios": 362,
-          "vistas": 39947
+          "titulo": "DESBURRANDO al Prestifilippo - ¿isabelita o MILEI?",
+          "canal": "JESUSCABRERA2528",
+          "url": "https://www.youtube.com/watch?v=VQEomsm31IY",
+          "comentarios": 246,
+          "vistas": 13698
         },
         {
-          "titulo": "BREGMAN fue a BLENDER y dejó a todos sin palabras",
-          "canal": "CASA 13",
-          "url": "https://www.youtube.com/watch?v=d1uL9wYPGmY",
-          "comentarios": 140,
-          "vistas": 52546
+          "titulo": "Una hija víctima del ERP habla de Santucho y su polémico homenaje: \"Fue un asesino terrorista\"",
+          "canal": "LA NACION",
+          "url": "https://www.youtube.com/watch?v=QFAB-aJgcfs",
+          "comentarios": 146,
+          "vistas": 22463
         },
         {
-          "titulo": "Myriam Bregman: \"No podemos permitir que sigan gobernando contra las mayorías\"",
-          "canal": "PTS : Partido de los Trabajadores Socialistas",
-          "url": "https://www.youtube.com/watch?v=N3hSkj30zvM",
-          "comentarios": 134,
-          "vistas": 26620
-        }
-      ],
-      "ejemplos": {
-        "positivos": [
-          {
-            "id": "UgzU9eSgbmN3swoXs2x4AaABAg",
-            "texto": "VAMOS ADELANTE A LA VICTORIA MYRIAM BREGMAN PRESIDENTA DE LAS Y LOS ARGENTINOS VIVA EL FRENTE DE IZQUIERDA UNIDAD Y VIVA EL SOCIALISMO ❤🇦🇷❤💪👏💖🇦🇷💖😍",
-            "likes": 6
-          },
-          {
-            "id": "UgwubGKRhTPbzIT4SMR4AaABAg",
-            "texto": "Buenas noches hnos. del PTS y hna. Dip. Myriam.Bregman, gracias por la información real. Atte. Rodolfo Pierola Ergueta Presidente del Consejo Internacional de Residentes Bolivianos en el Exterior.",
-            "likes": 5
-          },
-          {
-            "id": "UgyxdBqLgdMAy16A26F4AaABAg",
-            "texto": "Myriam Bregman, en esta casa te amamos! Soñamos con que seas nuestra presidenta y no vamos a parar hasta que ocurra.",
-            "likes": 0
-          }
-        ],
-        "negativos": [
-          {
-            "id": "UgxmPJvy9X_iDKzM3FB4AaABAg",
-            "texto": "Si queremos que no nos siga pasando lo mismo MYRIAM BREGMAN PRESIDENTE !!!!!",
-            "likes": 0
-          },
-          {
-            "id": "UgzEIRi5NncDFfhDXI14AaABAg",
-            "texto": "Y usted cree que los votamos a ustedes???😂😂 Solo quieren sacar votos para vivir mejor ellos, Bregman , Del Caño, etc. Cobrar su sueldo en el congreso",
-            "likes": 0
-          },
-          {
-            "id": "Ugx47Oyrz4bS1udZyXt4AaABAg",
-            "texto": "Si bien yo voto al PJ, pero Myriam Bregman, porque la actual Laboral  se contrapone con las normas laborales del Instituto General existe en Europa.",
-            "likes": 0
-          }
-        ]
-      },
-      "revisables": [
-        {
-          "id": "UgzU9eSgbmN3swoXs2x4AaABAg",
-          "texto": "VAMOS ADELANTE A LA VICTORIA MYRIAM BREGMAN PRESIDENTA DE LAS Y LOS ARGENTINOS VIVA EL FRENTE DE IZQUIERDA UNIDAD Y VIVA EL SOCIALISMO ❤🇦🇷❤💪👏💖🇦🇷💖😍",
-          "likes": 6,
-          "s": "POS"
-        },
-        {
-          "id": "UgwubGKRhTPbzIT4SMR4AaABAg",
-          "texto": "Buenas noches hnos. del PTS y hna. Dip. Myriam.Bregman, gracias por la información real. Atte. Rodolfo Pierola Ergueta Presidente del Consejo Internacional de Residentes Bolivianos en el Exterior.",
-          "likes": 5,
-          "s": "POS"
-        },
-        {
-          "id": "Ugw-3ANcWT5rg-buAVl4AaABAg",
-          "texto": "Myriam Bregman Presidenta",
-          "likes": 2,
-          "s": "NEU"
-        },
-        {
-          "id": "UgxmPJvy9X_iDKzM3FB4AaABAg",
-          "texto": "Si queremos que no nos siga pasando lo mismo MYRIAM BREGMAN PRESIDENTE !!!!!",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "UgyxdBqLgdMAy16A26F4AaABAg",
-          "texto": "Myriam Bregman, en esta casa te amamos! Soñamos con que seas nuestra presidenta y no vamos a parar hasta que ocurra.",
-          "likes": 0,
-          "s": "POS"
-        },
-        {
-          "id": "UgzWO_otG8CcCyzYC_l4AaABAg",
-          "texto": "Myriam Bregman, tiene que contar cuál es la Doctrina que representa, y la compare con la Doctrina Peronista, dicevqyevrs algo viejo,y cuál es su propuesta, adónde llegará Argentina? Estudia la Doctrina Peronista Myriam.nunca puede ser vieja la justicia social,la soberanía política y la independencia económica..",
-          "likes": 0,
-          "s": "NEU"
-        },
-        {
-          "id": "UgzEIRi5NncDFfhDXI14AaABAg",
-          "texto": "Y usted cree que los votamos a ustedes???😂😂 Solo quieren sacar votos para vivir mejor ellos, Bregman , Del Caño, etc. Cobrar su sueldo en el congreso",
-          "likes": 0,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugx47Oyrz4bS1udZyXt4AaABAg",
-          "texto": "Si bien yo voto al PJ, pero Myriam Bregman, porque la actual Laboral  se contrapone con las normas laborales del Instituto General existe en Europa.",
-          "likes": 0,
-          "s": "NEG"
-        }
-      ],
-      "emociones": {
-        "alegria": 2,
-        "tristeza": 0,
-        "enojo": 1,
-        "sorpresa": 0,
-        "asco": 0,
-        "miedo": 0,
-        "sin_emocion_clara": 5
-      },
-      "agresivos": 0,
-      "ponderado_likes": {
-        "POS": 14,
-        "NEG": 3,
-        "NEU": 4
-      },
-      "alcance": {
-        "videos": 40,
-        "vistas": 326998,
-        "likes_videos": 5208
-      },
-      "polemica": {
-        "respuestas": 0,
-        "promedio": 0.0,
-        "mas_discutido": {
-          "texto": "",
-          "respuestas": 0
-        }
-      },
-      "titulos": {
-        "POS": 0,
-        "NEG": 11,
-        "NEU": 10
-      },
-      "temas": [
-        [
-          "presidenta",
-          3
-        ],
-        [
-          "presidente",
-          2
-        ],
-        [
-          "buenas",
-          1
-        ],
-        [
-          "ergueta",
-          1
-        ],
-        [
-          "informacion",
-          1
-        ],
-        [
-          "gracias",
-          1
-        ],
-        [
-          "noches",
-          1
-        ],
-        [
-          "real",
-          1
-        ],
-        [
-          "rodolfo",
-          1
-        ],
-        [
-          "pierola",
-          1
-        ],
-        [
-          "internacional",
-          1
-        ],
-        [
-          "residentes",
-          1
-        ]
-      ]
-    },
-    "Larreta": {
-      "videos": 40,
-      "comentarios": 33,
-      "pocos_datos": true,
-      "canales": {
-        "Herrero Liberal  ": 16,
-        "Revolución Popular Noticias": 10,
-        "Agarrá La Pala": 3,
-        "Todo Noticias": 1,
-        "La Interna ": 1,
-        "Joni Viale Fandom": 1,
-        "Argentinos Online": 1
-      },
-      "videos_descartados": {
-        "ya_analizado": 0,
-        "canal_extranjero": 1,
-        "canal_oficial": 3
-      },
-      "comentarios_descartados": {
-        "ya_contado": 79,
-        "menciona_otros": 50,
-        "mismo_autor": 15,
-        "texto_repetido": 0,
-        "cuenta_nueva": 1,
-        "tope_canal": 38,
-        "ironia": 24
-      },
-      "videos_destacados": [
-        {
-          "titulo": "🔥 ¡SE PUDRIÓ TODO EN LN+! LARRETA Y CRISTINA PÉREZ PROTAGONIZARON UN FUERTE CRUCE EN VIVO",
-          "canal": "Herrero Liberal  ",
-          "url": "https://www.youtube.com/watch?v=faTs8Fy5sgM",
-          "comentarios": 475,
-          "vistas": 65635
-        },
-        {
-          "titulo": "CRUZARON A LARRETA, LO HUMILLARON Y SE LE C*GARON DE RISA POR PAPELÓN: \"MILEI ME ROMPIÓ EL C...\"",
-          "canal": "Agarrá La Pala",
-          "url": "https://www.youtube.com/watch?v=pLWePImq5x8",
-          "comentarios": 229,
-          "vistas": 24883
-        },
-        {
-          "titulo": "¡SE PUDRIÓ TODO EN VIVO! Larreta cruzó al aire a Cristina Pérez: \"Estás mintiendo\"",
+          "titulo": "¡¡PAPELONAZO DE LA POLICIA DE MILEI CONTRA 20 MANIESTANTES!! EL CONGRESO VALLADO",
           "canal": "Revolución Popular Noticias",
-          "url": "https://www.youtube.com/watch?v=NddE6o_CaW0",
-          "comentarios": 224,
-          "vistas": 94684
+          "url": "https://www.youtube.com/watch?v=SmhVMS9iZmU",
+          "comentarios": 146,
+          "vistas": 59230
         }
       ],
       "ejemplos": {
         "positivos": [
           {
-            "id": "UgzMjZmJ3RiJmkggoPh4AaABAg",
-            "texto": "Lo escuché en vivo, a pesar de muchas diferencias bien Larreta!!",
-            "likes": 18
+            "id": "Ugx2DXl-evAoeAPC1It4AaABAg",
+            "texto": "Vamossss.... VILLARRUELLLL...!!! ❤😊",
+            "likes": 2
           },
           {
-            "id": "UgzxpcRKy2fGSOw2Kht4AaABAg",
-            "texto": "Si hubiera actuado con esa energía le hubiera ido mejor a Larreta!!",
-            "likes": 5
-          },
-          {
-            "id": "Ugzhn0zp3OjlmhD_SnN4AaABAg",
-            "texto": "Vamos Larreta",
+            "id": "UgwjhZnh87eQc3H0oE94AaABAg",
+            "texto": "Ni Scioli ni Villarruel 👌🏻",
             "likes": 0
           }
         ],
         "negativos": [
           {
-            "id": "UgyNZ06zGfDS-utwESZ4AaABAg",
-            "texto": "Larreta se está peronizando",
-            "likes": 19
+            "id": "UgyE68MSPWzFkRPNIAh4AaABAg",
+            "texto": "El presto y Dannan (bananin y bananon), 2 mercenarios que hacen el trabajo sucio Villaruelista.",
+            "likes": 8
           },
           {
-            "id": "Ugxj4Wb3e_AmIUkwzyZ4AaABAg",
-            "texto": "PREGUNTENLE A LARRETA POR LAS CAUSAS QUE TIENE POR MALVERSACION DE FONDOS Y QUE UN JUEZ AMIGO HIZO QUE QUEDE TODO EN LA NADA.",
-            "likes": 7
+            "id": "UgzkyjA30T7qyiaH7XF4AaABAg",
+            "texto": "Siguen queriendo limpiar la imagen de Villarruel",
+            "likes": 4
           },
           {
-            "id": "Ugwr1-5W2ERA0wLTiqt4AaABAg",
-            "texto": "Larreta Ud es el FARO de la Mentiras!",
+            "id": "UgwefCp7Q40EWG4y1rR4AaABAg",
+            "texto": "Genial tu análisis!\nPresto y Dannan son unos traidores berretas juntos con Villaruel!",
             "likes": 4
           }
         ]
       },
       "revisables": [
         {
-          "id": "UgyNZ06zGfDS-utwESZ4AaABAg",
-          "texto": "Larreta se está peronizando",
-          "likes": 19,
+          "id": "UgyE68MSPWzFkRPNIAh4AaABAg",
+          "texto": "El presto y Dannan (bananin y bananon), 2 mercenarios que hacen el trabajo sucio Villaruelista.",
+          "likes": 8,
           "s": "NEG"
         },
         {
-          "id": "UgzMjZmJ3RiJmkggoPh4AaABAg",
-          "texto": "Lo escuché en vivo, a pesar de muchas diferencias bien Larreta!!",
-          "likes": 18,
-          "s": "POS"
-        },
-        {
-          "id": "UgzcQ8sMXl2l8U4lwb54AaABAg",
-          "texto": "En esta estoy con Larreta.❤ Y no el que Larreta no me gustaba pero me está resultando pragmático.",
-          "likes": 10,
-          "s": "NEU"
-        },
-        {
-          "id": "Ugxj4Wb3e_AmIUkwzyZ4AaABAg",
-          "texto": "PREGUNTENLE A LARRETA POR LAS CAUSAS QUE TIENE POR MALVERSACION DE FONDOS Y QUE UN JUEZ AMIGO HIZO QUE QUEDE TODO EN LA NADA.",
-          "likes": 7,
-          "s": "NEG"
-        },
-        {
-          "id": "UgzxpcRKy2fGSOw2Kht4AaABAg",
-          "texto": "Si hubiera actuado con esa energía le hubiera ido mejor a Larreta!!",
-          "likes": 5,
-          "s": "POS"
-        },
-        {
-          "id": "Ugwr1-5W2ERA0wLTiqt4AaABAg",
-          "texto": "Larreta Ud es el FARO de la Mentiras!",
+          "id": "UgzkyjA30T7qyiaH7XF4AaABAg",
+          "texto": "Siguen queriendo limpiar la imagen de Villarruel",
           "likes": 4,
           "s": "NEG"
         },
         {
-          "id": "Ugy9rRMcL-1giF8Hl254AaABAg",
-          "texto": "LARRETA PARA QUE LO QUEREMOS ES UN BERRETA NO DA PARA NADA",
-          "likes": 3,
+          "id": "UgwefCp7Q40EWG4y1rR4AaABAg",
+          "texto": "Genial tu análisis!\nPresto y Dannan son unos traidores berretas juntos con Villaruel!",
+          "likes": 4,
           "s": "NEG"
         },
         {
-          "id": "Ugz1B3clgFDJXm-bCPZ4AaABAg",
-          "texto": "Larreta cara dura piensa que va a ganar",
+          "id": "Ugx2DXl-evAoeAPC1It4AaABAg",
+          "texto": "Vamossss.... VILLARRUELLLL...!!! ❤😊",
+          "likes": 2,
+          "s": "POS"
+        },
+        {
+          "id": "Ugzrz3EM-q3xzxMtgt94AaABAg",
+          "texto": "Te re banco amigo y yo seguía a dannan pero ahora se volvió un operador resentido y ni hablemos del pelotudo de presto, que defiende a la traidora de villaruel",
           "likes": 2,
           "s": "NEG"
         },
         {
-          "id": "Ugx-0SNEaHGj_n3FLzh4AaABAg",
-          "texto": "\"¡ ES UN CADAVER LARRETA!\". NO SABIA QUE SE HABIA VUELTO TAN INTOLERANTE Y SOBERBIO.",
+          "id": "UgzSX0Q7qjwIi5RJYlx4AaABAg",
+          "texto": "gran video. Una lástima cómo se VENDIÓ el Presto, era un tipo confiable, y de la noche a la mañana defiende a VILLARRUEL. Qué va a ser... Hizo la gran Lanata (su ídolo).",
           "likes": 1,
           "s": "NEG"
         },
         {
-          "id": "UgzpCW3Ljly8K7Z9Dxx4AaABAg",
-          "texto": "Con esta entrevista se quedo sin votos... primero defiende a los que venden sin pagar impuestos en la calle cagando a los que si pagan, y después le declara la guerra a los que no pagan para cobrarle impuestos y gastar mas en un estado que quiere \"reducir\"... no es casualidad que Larreta rime con diarrea!",
+          "id": "UgyfzTrbpeVgRMvbGnZ4AaABAg",
+          "texto": "Es el mismo Presto que hablaba pestes de Villarruel?",
           "likes": 1,
           "s": "NEG"
         },
         {
-          "id": "UgxMXtLK1mSt2XNb1sl4AaABAg",
-          "texto": "UN JEFE DE GOBIERNO DINAMITANDO LAS AUTOPISTAS Y LA GENERAL AL PAZ??? ...Y EL CAOS VEHICULAR QUE CAUSARÍA, LARRETA? HASTA HACIENDO VIDEITOS SON UN INCONGRUENTE!",
+          "id": "UgzBiQhh4uRehAxZgYR4AaABAg",
+          "texto": "villaruel ¿no es peronista?",
           "likes": 1,
+          "s": "NEU"
+        },
+        {
+          "id": "UgwQco949rtBawVub-V4AaABAg",
+          "texto": "VICTORIA VILLARRUEL NO REIVINDICA a VIDELA.\nPone las cosas en su lugar.\nHubo muertos .\nY el pueblo ( mayoría) de la gente ACOMPAÑÓ a las FFAA en terminar con esta demencia terrorista.",
+          "likes": 0,
           "s": "NEG"
         },
         {
-          "id": "UgwH2sZYq6myd-cPm1p4AaABAg",
-          "texto": "Yo vivo en la provincia y no quiero viajar a la capital para atenderme en un hospital o ir a un Parque.. Si una madre llega de la provincia con su hijo es porque a atendense en capital es porque en provincia no hacen nada. Larreta anda paya...",
-          "likes": 1,
-          "s": "NEG"
-        },
-        {
-          "id": "Ugwc8Eg7mfFRdoXOSR14AaABAg",
-          "texto": "Larreta haciendo el ridiculo.....otra vez!",
-          "likes": 1,
-          "s": "NEG"
-        },
-        {
-          "id": "UgwrIpxo3Ct4KCVwV7h4AaABAg",
-          "texto": "No se que propone, pero si no cumplió cuando estaba menos si vuelve, Larreta no me convence.",
-          "likes": 1,
-          "s": "NEG"
-        },
-        {
-          "id": "UgxNkSNf9v_wd0oZOsl4AaABAg",
-          "texto": "Se puede ser pelotudo. Ok. Pero Larreta se abusa de ese derecho … mamita",
-          "likes": 1,
-          "s": "NEG"
+          "id": "UgwjhZnh87eQc3H0oE94AaABAg",
+          "texto": "Ni Scioli ni Villarruel 👌🏻",
+          "likes": 0,
+          "s": "POS"
         }
       ],
       "emociones": {
-        "alegria": 2,
-        "tristeza": 0,
-        "enojo": 22,
+        "alegria": 1,
+        "tristeza": 1,
+        "enojo": 5,
         "sorpresa": 0,
         "asco": 0,
         "miedo": 0,
-        "sin_emocion_clara": 9
+        "sin_emocion_clara": 3
       },
       "agresivos": 0,
       "ponderado_likes": {
-        "POS": 26,
-        "NEG": 73,
-        "NEU": 12
+        "POS": 4,
+        "NEG": 27,
+        "NEU": 2
       },
       "alcance": {
         "videos": 40,
-        "vistas": 382130,
-        "likes_videos": 7196
+        "vistas": 320569,
+        "likes_videos": 6308
       },
       "polemica": {
-        "respuestas": 14,
-        "promedio": 0.42,
+        "respuestas": 4,
+        "promedio": 0.4,
         "mas_discutido": {
-          "texto": "\"¡ ES UN CADAVER LARRETA!\". NO SABIA QUE SE HABIA VUELTO TAN INTOLERANTE Y SOBERBIO.",
-          "respuestas": 7
+          "texto": "Vamossss.... VILLARRUELLLL...!!! ❤😊",
+          "respuestas": 2
         }
       },
       "titulos": {
         "POS": 0,
-        "NEG": 26,
-        "NEU": 12
+        "NEG": 7,
+        "NEU": 4
       },
       "temas": [
         [
-          "gobierno",
+          "presto",
+          5
+        ],
+        [
+          "dannan",
           3
         ],
         [
-          "vivo",
+          "defiende",
           2
         ],
         [
-          "cadaver",
+          "vamossss",
+          1
+        ],
+        [
+          "villarruellll",
+          1
+        ],
+        [
+          "pone",
+          1
+        ],
+        [
+          "acompano",
+          1
+        ],
+        [
+          "ffaa",
+          1
+        ],
+        [
+          "pueblo",
+          1
+        ],
+        [
+          "terrorista",
+          1
+        ],
+        [
+          "muertos",
+          1
+        ],
+        [
+          "reivindica",
+          1
+        ]
+      ]
+    },
+    "Grabois": {
+      "videos": 40,
+      "comentarios": 37,
+      "pocos_datos": true,
+      "canales": {
+        "CASA 13": 14,
+        "Las Fuerzas de La Pala": 11,
+        "Agarrá La Pala": 9,
+        "Revolución Popular Noticias": 1,
+        "Con La Nuestra": 1,
+        "ls clipping": 1
+      },
+      "videos_descartados": {
+        "ya_analizado": 0,
+        "canal_extranjero": 0,
+        "canal_oficial": 7
+      },
+      "comentarios_descartados": {
+        "ya_contado": 17,
+        "menciona_otros": 17,
+        "mismo_autor": 0,
+        "texto_repetido": 8,
+        "cuenta_nueva": 1,
+        "tope_canal": 19,
+        "ironia": 15
+      },
+      "videos_destacados": [
+        {
+          "titulo": "GRABOIS HIZO UN TERRIBLE PAPELÓN EN EL CONGRESO #AGARRALAPALA #MILEI #KIRCHNERISMO",
+          "canal": "Las Fuerzas de La Pala",
+          "url": "https://www.youtube.com/watch?v=F6JOJp36zww",
+          "comentarios": 873,
+          "vistas": 119517
+        },
+        {
+          "titulo": "LA HISTORIA DE SANTUCHO: ERP Y ORGANIZACIONES ARMADAS | Editorial de O'Donnell y Tenembaum",
+          "canal": "Cenital",
+          "url": "https://www.youtube.com/watch?v=SACFE4k3CHY",
+          "comentarios": 320,
+          "vistas": 85730
+        },
+        {
+          "titulo": "GRABOIS se sacó y dejó expuesto a CAPUTO en plena camara de diputados",
+          "canal": "CASA 13",
+          "url": "https://www.youtube.com/watch?v=PDvit1XqZuE",
+          "comentarios": 258,
+          "vistas": 130726
+        }
+      ],
+      "ejemplos": {
+        "positivos": [
+          {
+            "id": "UgzXxxg6HspSgMeavb14AaABAg",
+            "texto": "Excelente Grabois!!",
+            "likes": 76
+          },
+          {
+            "id": "UgwIO18I_RRXEVl-0x94AaABAg",
+            "texto": "Bravo GRABOIS !!!!! ❤❤❤",
+            "likes": 11
+          },
+          {
+            "id": "Ugwm7uFlCfmsF9QINHN4AaABAg",
+            "texto": "Adelante Grabois y diputado Leiva",
+            "likes": 5
+          }
+        ],
+        "negativos": [
+          {
+            "id": "Ugzy6fUMyhxOGC_oogd4AaABAg",
+            "texto": "Grabois ya tiene que ir,en cana que espera la, justicia????",
+            "likes": 76
+          },
+          {
+            "id": "UgywvpWepR_YYUzqpQR4AaABAg",
+            "texto": "Clarisimo Grabois, es asi.. que triste estos diputados y senadores vendidos y traidores a la patria, votando por su bolsillo y ambición, cero convicción,  son cobardes y traidores! si seguimos asi terminamos como africa...todos esclavos, gracias Grabois!",
+            "likes": 41
+          },
+          {
+            "id": "UgxYAa2VmtVVi-Dm7al4AaABAg",
+            "texto": "GRACIAS POR ESTAR JUAN GRABOIS!! POBRE ARGENTINA",
+            "likes": 39
+          }
+        ]
+      },
+      "revisables": [
+        {
+          "id": "UgzXxxg6HspSgMeavb14AaABAg",
+          "texto": "Excelente Grabois!!",
+          "likes": 76,
+          "s": "POS"
+        },
+        {
+          "id": "Ugzy6fUMyhxOGC_oogd4AaABAg",
+          "texto": "Grabois ya tiene que ir,en cana que espera la, justicia????",
+          "likes": 76,
+          "s": "NEG"
+        },
+        {
+          "id": "UgywvpWepR_YYUzqpQR4AaABAg",
+          "texto": "Clarisimo Grabois, es asi.. que triste estos diputados y senadores vendidos y traidores a la patria, votando por su bolsillo y ambición, cero convicción,  son cobardes y traidores! si seguimos asi terminamos como africa...todos esclavos, gracias Grabois!",
+          "likes": 41,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxYAa2VmtVVi-Dm7al4AaABAg",
+          "texto": "GRACIAS POR ESTAR JUAN GRABOIS!! POBRE ARGENTINA",
+          "likes": 39,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugyk99YDmmlTOWQ5fZ14AaABAg",
+          "texto": "👏👏👏  por mas GRABOIS ...",
+          "likes": 24,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugx205T1g39kJ1Zzz_t4AaABAg",
+          "texto": "NO TE CALLES GRABOIS...!!!!",
+          "likes": 19,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwIO18I_RRXEVl-0x94AaABAg",
+          "texto": "Bravo GRABOIS !!!!! ❤❤❤",
+          "likes": 11,
+          "s": "POS"
+        },
+        {
+          "id": "UgzbgkrhcDi_PiJGj794AaABAg",
+          "texto": "Este tipo Grabois , sigue libre ? ... que pasa con la justicia?...",
+          "likes": 10,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugx6YwTExSkiR4ww5dJ4AaABAg",
+          "texto": "Bravo Grabois Y Leiva  👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋",
+          "likes": 7,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugx_laWGyWoGVAafOmt4AaABAg",
+          "texto": "todos con grabois en esta",
+          "likes": 6,
+          "s": "NEU"
+        },
+        {
+          "id": "Ugwm7uFlCfmsF9QINHN4AaABAg",
+          "texto": "Adelante Grabois y diputado Leiva",
+          "likes": 5,
+          "s": "POS"
+        },
+        {
+          "id": "UgxlJK_S1F6ubhFCG-54AaABAg",
+          "texto": "Cuándo va a ir preso Grabois? Que más se necesita para que vaya preso? Quien lo proteje además de los fueros? Sres de la Justicia POR FAVOR!",
+          "likes": 4,
+          "s": "NEG"
+        },
+        {
+          "id": "UgznLHElvaVaKnTirlV4AaABAg",
+          "texto": "BUENAAAAA GRABOISSSS, CON LA VERDAD SE VA A TODAS PARTES 💪🇦🇷",
+          "likes": 3,
+          "s": "NEU"
+        },
+        {
+          "id": "UgyQIMzPXBSgFoPeQcJ4AaABAg",
+          "texto": "Lamentable Grabois, se olvidó de las casas que se afanó. Vergüenza no se le puede pedir, ya se sabe que no tiene.",
+          "likes": 2,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwIl7J_NFYgJb_ANvZ4AaABAg",
+          "texto": "Grabois hablando de que otro roba y el que, se robo todo, está procesado y la justicia lo va alcanzar pronto",
+          "likes": 2,
+          "s": "NEG"
+        }
+      ],
+      "emociones": {
+        "alegria": 8,
+        "tristeza": 2,
+        "enojo": 13,
+        "sorpresa": 0,
+        "asco": 1,
+        "miedo": 0,
+        "sin_emocion_clara": 13
+      },
+      "agresivos": 0,
+      "ponderado_likes": {
+        "POS": 109,
+        "NEG": 221,
+        "NEU": 45
+      },
+      "alcance": {
+        "videos": 40,
+        "vistas": 707923,
+        "likes_videos": 15074
+      },
+      "polemica": {
+        "respuestas": 10,
+        "promedio": 0.27,
+        "mas_discutido": {
+          "texto": "Grabois ya tiene que ir,en cana que espera la, justicia????",
+          "respuestas": 9
+        }
+      },
+      "titulos": {
+        "POS": 0,
+        "NEG": 24,
+        "NEU": 7
+      },
+      "temas": [
+        [
+          "gracias",
+          5
+        ],
+        [
+          "preso",
+          5
+        ],
+        [
+          "justicia",
+          4
+        ],
+        [
+          "leiva",
+          4
+        ],
+        [
+          "verdad",
+          3
+        ],
+        [
+          "afano",
           2
         ],
         [
-          "perez",
+          "verguenza",
           2
         ],
         [
-          "piquetes",
+          "roba",
           2
         ],
         [
-          "construir",
+          "plata",
           2
         ],
         [
@@ -2689,24 +2355,530 @@
           2
         ],
         [
-          "ganar",
+          "pobre",
           2
         ],
         [
-          "deja",
+          "excelente",
+          2
+        ]
+      ]
+    },
+    "Bregman": {
+      "videos": 40,
+      "comentarios": 45,
+      "pocos_datos": true,
+      "canales": {
+        "CASA 13": 18,
+        "Revolución Popular Noticias": 11,
+        "La Izquierda Diario +": 9,
+        "SE VIENE": 4,
+        "Mate con Mote": 3
+      },
+      "videos_descartados": {
+        "ya_analizado": 0,
+        "canal_extranjero": 0,
+        "canal_oficial": 0
+      },
+      "comentarios_descartados": {
+        "ya_contado": 6,
+        "menciona_otros": 2,
+        "mismo_autor": 6,
+        "texto_repetido": 0,
+        "cuenta_nueva": 0,
+        "tope_canal": 4,
+        "ironia": 8
+      },
+      "videos_destacados": [
+        {
+          "titulo": "MAYANS cruzó a SANTILLI en plena exposición en el senado",
+          "canal": "CASA 13",
+          "url": "https://www.youtube.com/watch?v=9O861K0zqU0",
+          "comentarios": 1179,
+          "vistas": 276616
+        },
+        {
+          "titulo": "💥 \"MIRÁ SI ME VAS A CALLAR A VOS",
+          "canal": "Revolución Popular Noticias",
+          "url": "https://www.youtube.com/watch?v=c6rEpF9VCpQ",
+          "comentarios": 250,
+          "vistas": 78224
+        },
+        {
+          "titulo": "PAGANO y BREGMAN cruzaron a los LIBERTARIOA en la sesion de diputados",
+          "canal": "CASA 13",
+          "url": "https://www.youtube.com/watch?v=xuuRQh9hKW0",
+          "comentarios": 235,
+          "vistas": 88720
+        }
+      ],
+      "ejemplos": {
+        "positivos": [
+          {
+            "id": "UgyGgPhz2muWTavMFg94AaABAg",
+            "texto": "Myriam Bregman me hace sentir orgulloso, todavía tenemos dirigentes con coraje y que  dicen las cosas sin tener  miedo y como son de verdad!!!!!!!",
+            "likes": 27
+          },
+          {
+            "id": "Ugzm2xWg5XWcpacuioN4AaABAg",
+            "texto": "Que genia Mirian Bregman!!!!! Tiene los ovarios bien puestos!!! A ver cuando el pueblo va a apoyar estas ideas y dejar de votar a estos corruptos impresentables!!!",
+            "likes": 25
+          },
+          {
+            "id": "Ugyz_90T8r-YtyEfPf54AaABAg",
+            "texto": "Es una gran verdad muy bien Miriam bregman",
+            "likes": 25
+          }
+        ],
+        "negativos": [
+          {
+            "id": "Ugwxpqed2S-fcMSCzJp4AaABAg",
+            "texto": "ABAJO LA REFORMA LABORAL Y TODAS LAS REFORMAS DE LOS VENDEPATRIA !!!....BIEN POR BREGMAN !!!",
+            "likes": 20
+          },
+          {
+            "id": "UgyRh6wYUbN763tzc094AaABAg",
+            "texto": "¿Cuánto es el sueldo (\"la dieta\") de un diputado como la señora Myriam Bregman? Empecemos su discurso demagógico hablando de lo propio señora...",
+            "likes": 9
+          },
+          {
+            "id": "UgxQgZ9DuzKSspCVJvN4AaABAg",
+            "texto": "Pobre mina y bueno cuando elegis una ideologia aveces tenes que defender lo ridiculo y dijo cuanto cobra stornelli y ella cuanto cobra?por ser de izquierda y popular tendria que cobrar menos que los enemigos capitalistas imperialistas explotadores etc andaaa bregman te quiero ver",
+            "likes": 9
+          }
+        ]
+      },
+      "revisables": [
+        {
+          "id": "UgzJvTMX0IaUnZb2rUN4AaABAg",
+          "texto": "Bregman, Santucho DELINQUIR TOTAL😮😮😮😮😮",
+          "likes": 35,
+          "s": "NEU"
+        },
+        {
+          "id": "UgxqvmXVnZPIU4GX2oB4AaABAg",
+          "texto": "Pagano Y Bregman  Felicitaciones 👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋👋",
+          "likes": 32,
+          "s": "NEU"
+        },
+        {
+          "id": "UgyGgPhz2muWTavMFg94AaABAg",
+          "texto": "Myriam Bregman me hace sentir orgulloso, todavía tenemos dirigentes con coraje y que  dicen las cosas sin tener  miedo y como son de verdad!!!!!!!",
+          "likes": 27,
+          "s": "POS"
+        },
+        {
+          "id": "Ugzm2xWg5XWcpacuioN4AaABAg",
+          "texto": "Que genia Mirian Bregman!!!!! Tiene los ovarios bien puestos!!! A ver cuando el pueblo va a apoyar estas ideas y dejar de votar a estos corruptos impresentables!!!",
+          "likes": 25,
+          "s": "POS"
+        },
+        {
+          "id": "Ugyz_90T8r-YtyEfPf54AaABAg",
+          "texto": "Es una gran verdad muy bien Miriam bregman",
+          "likes": 25,
+          "s": "POS"
+        },
+        {
+          "id": "UgwRZ5DVoLQKwxm0t2l4AaABAg",
+          "texto": "Simplemente gracias por decirlo las diputadas Pagano y Bregman hablar con la verdad y de frente 👍👏👏👏👏👏ahora el gran pueblo Argentino tiene que pensar y decidir 🇦🇷🤩🫂",
+          "likes": 24,
+          "s": "POS"
+        },
+        {
+          "id": "UgxIzYx1Qz0IS5DSnX54AaABAg",
+          "texto": "Muy bien Bregman",
+          "likes": 24,
+          "s": "POS"
+        },
+        {
+          "id": "UgwaxrZ6BBG9reAJQ314AaABAg",
+          "texto": "nadie como Bregman! ojala hubiera un par más como Ella!",
+          "likes": 21,
+          "s": "POS"
+        },
+        {
+          "id": "Ugwxpqed2S-fcMSCzJp4AaABAg",
+          "texto": "ABAJO LA REFORMA LABORAL Y TODAS LAS REFORMAS DE LOS VENDEPATRIA !!!....BIEN POR BREGMAN !!!",
+          "likes": 20,
+          "s": "NEG"
+        },
+        {
+          "id": "UgwmFzRUYhTOvIhZJRt4AaABAg",
+          "texto": "Genial la Diputada Myriam Bregman. ✊",
+          "likes": 17,
+          "s": "POS"
+        },
+        {
+          "id": "UgyRh6wYUbN763tzc094AaABAg",
+          "texto": "¿Cuánto es el sueldo (\"la dieta\") de un diputado como la señora Myriam Bregman? Empecemos su discurso demagógico hablando de lo propio señora...",
+          "likes": 9,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxQgZ9DuzKSspCVJvN4AaABAg",
+          "texto": "Pobre mina y bueno cuando elegis una ideologia aveces tenes que defender lo ridiculo y dijo cuanto cobra stornelli y ella cuanto cobra?por ser de izquierda y popular tendria que cobrar menos que los enemigos capitalistas imperialistas explotadores etc andaaa bregman te quiero ver en cuba en rusia o corea del norte a ver que funcion te dan cuando le decis soy de la izquierda argentina toma agarra l",
+          "likes": 9,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugz4Hjwn7AGxXTgGeOt4AaABAg",
+          "texto": "Muy bien Bregman hay que decirle la verdad",
+          "likes": 9,
+          "s": "POS"
+        },
+        {
+          "id": "UgzDYltWmri8-MVtNPt4AaABAg",
+          "texto": "Grandisima Myriam Bregman !! !!!!",
+          "likes": 8,
+          "s": "POS"
+        },
+        {
+          "id": "UgzBEHQ60SZUDoFexWh4AaABAg",
+          "texto": "Impecable Bregman\nExcelente representante de pueblo\nFelicitaciones❤❤❤❤",
+          "likes": 8,
+          "s": "POS"
+        }
+      ],
+      "emociones": {
+        "alegria": 15,
+        "tristeza": 0,
+        "enojo": 10,
+        "sorpresa": 0,
+        "asco": 1,
+        "miedo": 0,
+        "sin_emocion_clara": 19
+      },
+      "agresivos": 1,
+      "ponderado_likes": {
+        "POS": 230,
+        "NEG": 79,
+        "NEU": 99
+      },
+      "alcance": {
+        "videos": 40,
+        "vistas": 567812,
+        "likes_videos": 19638
+      },
+      "polemica": {
+        "respuestas": 15,
+        "promedio": 0.33,
+        "mas_discutido": {
+          "texto": "¿Cuánto es el sueldo (\"la dieta\") de un diputado como la señora Myriam Bregman? Empecemos su discurso demagógico hablando de lo propio señora...",
+          "respuestas": 3
+        }
+      },
+      "titulos": {
+        "POS": 1,
+        "NEG": 9,
+        "NEU": 10
+      },
+      "temas": [
+        [
+          "pagano",
+          5
+        ],
+        [
+          "excelente",
+          5
+        ],
+        [
+          "izquierda",
+          4
+        ],
+        [
+          "verdad",
+          4
+        ],
+        [
+          "pueblo",
+          4
+        ],
+        [
+          "frente",
+          3
+        ],
+        [
+          "gran",
+          3
+        ],
+        [
+          "historia",
           2
         ],
         [
-          "madre",
+          "trabajadores",
           2
         ],
         [
-          "politico",
+          "tendria",
           2
         ],
         [
-          "calle",
+          "nacional",
           2
+        ],
+        [
+          "campana",
+          2
+        ]
+      ]
+    },
+    "Larreta": {
+      "videos": 40,
+      "comentarios": 21,
+      "pocos_datos": true,
+      "canales": {
+        "Ensalada Rusa": 18,
+        "El Destape": 2,
+        "Letra P": 1
+      },
+      "videos_descartados": {
+        "ya_analizado": 0,
+        "canal_extranjero": 2,
+        "canal_oficial": 1
+      },
+      "comentarios_descartados": {
+        "ya_contado": 1,
+        "menciona_otros": 27,
+        "mismo_autor": 5,
+        "texto_repetido": 1,
+        "cuenta_nueva": 0,
+        "tope_canal": 39,
+        "ironia": 2
+      },
+      "videos_destacados": [
+        {
+          "titulo": "Cosas que NO dice la Serie de Anibal Gordon",
+          "canal": "DDVlog",
+          "url": "https://www.youtube.com/watch?v=cC8-a8-hzIo",
+          "comentarios": 225,
+          "vistas": 46215
+        },
+        {
+          "titulo": "¿Larreta se junta con Cristina Kirchner? | Ensalada Rusa",
+          "canal": "Ensalada Rusa",
+          "url": "https://www.youtube.com/watch?v=6LV9GXCHXJs",
+          "comentarios": 191,
+          "vistas": 60982
+        },
+        {
+          "titulo": "Larreta sin filtro: la traición del PRO, el pacto con el peronismo y Jorge Macri | Ensalada Rusa",
+          "canal": "Ensalada Rusa",
+          "url": "https://www.youtube.com/watch?v=rxhXbNROgLY",
+          "comentarios": 169,
+          "vistas": 26445
+        }
+      ],
+      "ejemplos": {
+        "positivos": [
+          {
+            "id": "Ugyfvwu86RqdJOJCBzN4AaABAg",
+            "texto": "Me caia muy bien la ex esposa de Larreta...y le agradezco las bicisendas...una apuesta valiente para convertir CABA en una ciudad mas moderna, sana y feliz",
+            "likes": 1
+          },
+          {
+            "id": "UgxmeJFSetLs8KEY5W14AaABAg",
+            "texto": "A mí me gusta Larreta.. Uno de los más creíbles.. las Ciudad estaba mejor.. Eso sin dudas está a la vista",
+            "likes": 1
+          },
+          {
+            "id": "UgzqWYpv2WL9VasFBm54AaABAg",
+            "texto": "Me encanto cómo habló Larreta",
+            "likes": 1
+          }
+        ],
+        "negativos": [
+          {
+            "id": "UgzTt86RFq7pTSgZzyp4AaABAg",
+            "texto": "yo peroncho dekada ganada a full campora PyV. Reconozco que Larreta hizo obras, buena gestión tenía la ciudad limpia. Se equivocó de electorado,  su gente vota motosierra51 no propuestas",
+            "likes": 9
+          },
+          {
+            "id": "Ugw_bZTjXKklgQvrMrt4AaABAg",
+            "texto": "No le creo nada a Larreta",
+            "likes": 5
+          },
+          {
+            "id": "UgycIZhTWMCCZOznv9t4AaABAg",
+            "texto": "Pero que raro si sanatorio es lo mismo que larreta",
+            "likes": 3
+          }
+        ]
+      },
+      "revisables": [
+        {
+          "id": "UgzTt86RFq7pTSgZzyp4AaABAg",
+          "texto": "yo peroncho dekada ganada a full campora PyV. Reconozco que Larreta hizo obras, buena gestión tenía la ciudad limpia. Se equivocó de electorado,  su gente vota motosierra51 no propuestas",
+          "likes": 9,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugw_bZTjXKklgQvrMrt4AaABAg",
+          "texto": "No le creo nada a Larreta",
+          "likes": 5,
+          "s": "NEG"
+        },
+        {
+          "id": "UgycIZhTWMCCZOznv9t4AaABAg",
+          "texto": "Pero que raro si sanatorio es lo mismo que larreta",
+          "likes": 3,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugzq1gZu8BiGzhi3PB14AaABAg",
+          "texto": "esta bien que juegue larreta, a ver si puede arrastrar votos para partir un poco al pro y lla",
+          "likes": 2,
+          "s": "NEU"
+        },
+        {
+          "id": "UgwnHrmD8AbQQfIoPhR4AaABAg",
+          "texto": "Todo bien hasta que empiezan a hablar de \"valores\"...  Ahora, lo corrido que está todo a la ultraderecha que hace quedar a Larreta como el Che Guevara.",
+          "likes": 1,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugyfvwu86RqdJOJCBzN4AaABAg",
+          "texto": "Me caia muy bien la ex esposa de Larreta...y le agradezco las bicisendas...una apuesta valiente para convertir CABA en una ciudad mas moderna, sana y feliz",
+          "likes": 1,
+          "s": "POS"
+        },
+        {
+          "id": "UgxmeJFSetLs8KEY5W14AaABAg",
+          "texto": "A mí me gusta Larreta.. Uno de los más creíbles.. las Ciudad estaba mejor.. Eso sin dudas está a la vista",
+          "likes": 1,
+          "s": "POS"
+        },
+        {
+          "id": "UgzqWYpv2WL9VasFBm54AaABAg",
+          "texto": "Me encanto cómo habló Larreta",
+          "likes": 1,
+          "s": "POS"
+        },
+        {
+          "id": "UgyFCMCISqRGHWnKdkx4AaABAg",
+          "texto": "Dónde anuncia las reuniones con vecinos??? Yo quiero ir aunque nunca Larreta le dio bola a la zona sur de la Ciudad",
+          "likes": 0,
+          "s": "NEU"
+        },
+        {
+          "id": "UgwjKMwvLuRpQG1gv4J4AaABAg",
+          "texto": "Me encantó esta entrevista. Muy bien Rial  trayendo a Larreta. (Lo mejor que tenía el PRO). Viene bien escucharlo. 👏👏",
+          "likes": 0,
+          "s": "POS"
+        },
+        {
+          "id": "Ugw_VJOVU_N65Dnx8Lt4AaABAg",
+          "texto": "Larreta el que se disculpó con un tipo arrestado que atropelló a un piquetero?",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "UgxbSfeBQrf3NjRcqdZ4AaABAg",
+          "texto": "Que bien que Larreta cambio y se humanozo",
+          "likes": 0,
+          "s": "POS"
+        },
+        {
+          "id": "UgxpGaR7Ac208iPXgsd4AaABAg",
+          "texto": "Tengo una leve sospecha de que larreta paga para que lo entrevisten.  Lo he visto en varios medios últimamente y nada es casual",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "Ugz8z-LMQxQ-lHO9fWl4AaABAg",
+          "texto": "no entiende larreta que para \"HACER\" necesitas plata, QUE NO HAY",
+          "likes": 0,
+          "s": "NEG"
+        },
+        {
+          "id": "UgyK6-fpn8Traub-bRJ4AaABAg",
+          "texto": "Boah el creerse una Jovita no se le fue. Wake up larreta, dejaba mucho que desear tu gobernación en la ciudad.",
+          "likes": 0,
+          "s": "NEG"
+        }
+      ],
+      "emociones": {
+        "alegria": 5,
+        "tristeza": 1,
+        "enojo": 3,
+        "sorpresa": 0,
+        "asco": 0,
+        "miedo": 0,
+        "sin_emocion_clara": 12
+      },
+      "agresivos": 0,
+      "ponderado_likes": {
+        "POS": 8,
+        "NEG": 31,
+        "NEU": 5
+      },
+      "alcance": {
+        "videos": 40,
+        "vistas": 241707,
+        "likes_videos": 10637
+      },
+      "polemica": {
+        "respuestas": 8,
+        "promedio": 0.38,
+        "mas_discutido": {
+          "texto": "yo peroncho dekada ganada a full campora PyV. Reconozco que Larreta hizo obras, buena gestión tenía la ciudad limpia. Se equivocó de electorado,  su gente vota motosierra51 no propuestas",
+          "respuestas": 5
+        }
+      },
+      "titulos": {
+        "POS": 1,
+        "NEG": 18,
+        "NEU": 11
+      },
+      "temas": [
+        [
+          "ciudad",
+          5
+        ],
+        [
+          "encanto",
+          2
+        ],
+        [
+          "gestion",
+          2
+        ],
+        [
+          "hablar",
+          1
+        ],
+        [
+          "valores",
+          1
+        ],
+        [
+          "guevara",
+          1
+        ],
+        [
+          "quedar",
+          1
+        ],
+        [
+          "empiezan",
+          1
+        ],
+        [
+          "corrido",
+          1
+        ],
+        [
+          "ultraderecha",
+          1
+        ],
+        [
+          "caba",
+          1
+        ],
+        [
+          "apuesta",
+          1
         ]
       ]
     }
